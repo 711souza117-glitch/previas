@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Barbearia Tesoura · Brumadinho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#f2b544;--c2:#c0392b;--bg:#08080b;--bg2:#101016;--line:rgba(255,255,255,.08);--txt:#ececf1;--mut:#9a9aa8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:Montserrat,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo{position:fixed;left:12px;bottom:12px;z-index:60;font-size:11px;color:var(--mut);background:rgba(16,16,22,.9);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+nav{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(12px);background:rgba(8,8,11,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo b{color:var(--c);text-shadow:0 0 18px var(--c)}
+.menu{display:flex;gap:26px;font-size:14px;color:var(--mut)}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--c);color:#0b0b0f;font-weight:700;font-family:Montserrat;padding:14px 26px;border-radius:999px;box-shadow:0 0 0 0 var(--c),0 10px 40px -8px var(--c);transition:.25s;border:0;cursor:pointer;font-size:15px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 30px 2px var(--c)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--c);color:var(--c)}
+header{min-height:100vh;display:flex;align-items:center;position:relative;padding-top:68px;overflow:hidden}
+.glow{position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--c) 0%,transparent 65%);opacity:.22;filter:blur(40px);right:-120px;top:10%;animation:float 9s ease-in-out infinite}
+.glow.b{background:radial-gradient(circle,var(--c2) 0%,transparent 65%);left:-200px;top:55%;right:auto;opacity:.14;animation-delay:-4s}
+@keyframes float{50%{transform:translate(-40px,40px) scale(1.08)}}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;z-index:2}
+.tag{display:inline-block;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--mut);margin-bottom:22px}
+.tag span{color:var(--c)}
+h1{font-size:clamp(40px,6.4vw,78px);font-weight:900;line-height:1.02;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--c);text-shadow:0 0 30px var(--c)}
+.sub{color:var(--mut);font-size:18px;max-width:520px;margin:22px 0 34px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stars{margin-top:34px;display:flex;align-items:center;gap:12px;color:var(--mut);font-size:14px}
+.stars b{font-family:Montserrat;font-size:26px;color:#fff}
+.stars i{color:#ffc93c;font-style:normal;letter-spacing:2px}
+.pole{justify-self:center;position:relative;width:220px;height:380px}
+.pole .tube{position:absolute;left:60px;top:40px;width:100px;height:300px;border-radius:50px;overflow:hidden;border:3px solid rgba(255,255,255,.15);box-shadow:0 0 60px -10px var(--c)}
+.pole .stripes{position:absolute;inset:-100% 0 0;background:repeating-linear-gradient(-45deg,var(--c) 0 22px,#fff 22px 44px,var(--c2) 44px 66px,#fff 66px 88px);animation:spin 3s linear infinite}
+@keyframes spin{to{transform:translateY(124px)}}
+.pole .cap{position:absolute;left:50px;width:120px;height:44px;border-radius:22px;background:linear-gradient(#2a2a33,#15151b);border:1px solid var(--line)}
+.pole .cap.t{top:10px}.pole .cap.b{bottom:10px}
+.pole .icon{position:absolute;right:-10px;top:150px;font-size:54px;filter:drop-shadow(0 0 18px var(--c));animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) rotate(-8deg)}}
+.strip{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;white-space:nowrap;padding:16px 0}
+.strip div{display:inline-block;animation:mq 40s linear infinite;font-family:Montserrat;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;color:var(--mut)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 0}
+.head{text-align:center;max-width:640px;margin:0 auto 54px}
+.head small{color:var(--c);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+h2{font-size:clamp(30px,4vw,46px);font-weight:900;line-height:1.1;margin:10px 0 12px}
+.head p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#14141b,#0e0e13);border:1px solid var(--line);border-radius:20px;padding:28px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:var(--c);box-shadow:0 20px 50px -20px var(--c)}
+.card .ico{font-size:30px;width:58px;height:58px;display:grid;place-items:center;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:18px}
+.card h3{font-size:19px;font-weight:700;margin-bottom:6px}
+.card p{color:var(--mut);font-size:15px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.why div{padding:26px;border-left:2px solid var(--c);background:rgba(255,255,255,.02);border-radius:0 16px 16px 0}
+.why b{font-family:Montserrat;font-size:17px;display:block;margin-bottom:4px}
+.why span{color:var(--mut);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.steps div{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px}
+.steps div::before{counter-increment:s;content:"0" counter(s);font-family:Montserrat;font-weight:900;font-size:42px;color:var(--c);text-shadow:0 0 20px var(--c);display:block;margin-bottom:6px}
+.steps b{font-family:Montserrat;display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--mut);font-size:15px}
+.sim{max-width:760px;margin:0 auto;background:linear-gradient(160deg,#16161e,#0d0d12);border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:0 30px 80px -40px var(--c)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:18px 0 24px}
+.opt{display:flex;align-items:center;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:.2s;font-size:15px}
+.opt:hover{border-color:var(--c)}
+.opt input{accent-color:var(--c);width:18px;height:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+input[type=text],select,textarea{width:100%;background:#0b0b10;border:1px solid var(--line);border-radius:12px;padding:14px;color:#fff;font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--c)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:30px}
+.box h3{font-size:20px;margin-bottom:14px}
+.box ul{list-style:none}
+.box li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.box li span:last-child{color:var(--mut)}
+.box p{color:var(--mut);margin-bottom:18px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:13px;text-align:center}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.fab svg{width:32px;height:32px;fill:#fff}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:860px){.menu{display:none}.logo{font-size:16px}.logo span{max-width:170px;line-height:1.15}.hero{grid-template-columns:1fr;text-align:left}.pole{display:none}.steps,.info,.row{grid-template-columns:1fr}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#" class="logo">✂️ <span>Barbearia Tesoura</span></a>
+<div class="menu"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#agendar">Agendar</a><a href="#contato">Contato</a></div>
+<a class="btn" href="#agendar">Agendar</a></div></nav>
+
+<header><div class="glow"></div><div class="glow b"></div>
+<div class="wrap hero">
+<div>
+<div class="tag"><span>●</span> Barbearia em Brumadinho</div>
+<h1>Corte de respeito, sem fila de espera.</h1>
+<p class="sub">Atendimento rápido, profissionais caprichosos e o preço justo que Brumadinho já conhece. Agende seu horário em segundos.</p>
+<div class="ctas"><a class="btn" href="#agendar">Agendar pelo WhatsApp →</a><a class="btn ghost" href="#servicos">Ver serviços</a></div>
+<div class="stars"><b>5,0</b><div><i>★★★★★</i><br>330 avaliações no Google</div></div>
+</div>
+<div class="pole"><div class="cap t"></div><div class="tube"><div class="stripes"></div></div><div class="cap b"></div><div class="icon">✂️</div></div>
+</div></header>
+
+<div class="strip"><div>Corte ✦ Barba ✦ Degradê ✦ Corte infantil ✦ Sobrancelha ✦ Sem fila ✦ Corte ✦ Barba ✦ Degradê ✦ Corte infantil ✦ Sobrancelha ✦ Sem fila ✦ Corte ✦ Barba ✦ Degradê ✦ Corte infantil ✦ Sobrancelha ✦ Sem fila ✦ Corte ✦ Barba ✦ Degradê ✦ Corte infantil ✦ Sobrancelha ✦ Sem fila ✦ </div></div>
+
+<section id="servicos"><div class="wrap">
+<div class="head reveal"><small>Serviços</small><h2>O que fazemos por você</h2><p>Escolha o serviço e agende direto pelo WhatsApp, sem fila e sem complicação.</p></div>
+<div class="grid"><div class="card reveal"><div class="ico">💈</div><h3>Corte masculino</h3><p>Do social ao degradê, do jeito que você pedir.</p></div><div class="card reveal"><div class="ico">🧔</div><h3>Barba</h3><p>Desenho, alinhamento e acabamento na navalha.</p></div><div class="card reveal"><div class="ico">✨</div><h3>Corte + barba</h3><p>O combo completo para sair renovado.</p></div><div class="card reveal"><div class="ico">👦</div><h3>Corte infantil</h3><p>Paciência e carinho com os pequenos.</p></div></div>
+</div></section>
+
+<section style="background:var(--bg2)"><div class="wrap">
+<div class="head reveal"><small>Por que nós</small><h2>Quem vem, volta</h2></div>
+<div class="why reveal">
+<div><b>Nota 5,0 no Google</b><span>330 clientes avaliaram o atendimento.</span></div>
+<div><b>Atendimento com hora marcada</b><span>Você chega no seu horário e é atendido.</span></div>
+<div><b>Ambiente caprichado</b><span>Espaço limpo, confortável e bem cuidado.</span></div>
+<div><b>No coração de Brumadinho</b><span>Fácil de chegar, perto de tudo.</span></div>
+</div></div></section>
+
+<section id="como"><div class="wrap">
+<div class="head reveal"><small>Como funciona</small><h2>Agendar leva 1 minuto</h2></div>
+<div class="steps reveal">
+<div><b>Escolha o serviço</b><span>Marque o que você quer fazer no simulador abaixo.</span></div>
+<div><b>Mande no WhatsApp</b><span>A mensagem já vai pronta, é só enviar.</span></div>
+<div><b>Confirme o horário</b><span>A gente responde e garante sua vaga.</span></div>
+</div></div></section>
+
+<section id="agendar" style="background:var(--bg2)"><div class="wrap">
+<div class="head reveal"><small>Agendamento</small><h2>Monte seu horário</h2><p>Marque os serviços, escolha o dia e envie. Simples assim.</p></div>
+<form class="sim reveal" id="f">
+<b style="font-family:Montserrat">1. Serviços</b>
+<div class="opts"><label class="opt"><input type="checkbox" value="Corte masculino"><span>Corte masculino</span></label><label class="opt"><input type="checkbox" value="Barba"><span>Barba</span></label><label class="opt"><input type="checkbox" value="Corte + barba"><span>Corte + barba</span></label><label class="opt"><input type="checkbox" value="Corte infantil"><span>Corte infantil</span></label></div>
+<b style="font-family:Montserrat">2. Seus dados</b>
+<div class="row" style="margin-top:14px"><input type="text" id="n" placeholder="Seu nome" required><select id="d"><option>Hoje</option><option>Amanhã</option><option>Esta semana</option><option>Sábado</option></select></div>
+<div class="row"><select id="p"><option>Manhã</option><option>Tarde</option><option>Final da tarde</option></select><input type="text" id="o" placeholder="Observação (opcional)"></div>
+<button class="btn" style="width:100%;justify-content:center;margin-top:8px">Enviar pelo WhatsApp</button>
+</form></div></section>
+
+<section id="contato"><div class="wrap info">
+<div class="box reveal"><h3>📍 Onde estamos</h3><p>Rua Eurico de Oliveira Porto, 39 – São Sebastião, Brumadinho – MG (em frente à Polícia Civil)</p><a class="btn ghost" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rua+Eurico+de+Oliveira+Porto,+39+–+São+Sebastião,+Brumadinho+–+MG+(em+frente+à+Polícia+Civil)">Abrir no mapa</a></div>
+<div class="box reveal"><h3>🕒 Horários</h3><ul><li><span>Segunda a sexta</span><span>9h às 19h30</span></li><li><span>Sábado</span><span>8h às 16h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div>
+</div></section>
+
+<footer>© Barbearia Tesoura · Brumadinho, MG</footer>
+<div class="demo">Prévia de demonstração · criada por Ronaldo</div>
+<a class="fab" href="https://wa.me/5531995814333" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.5.7 4.9 2 7L3 29l6.5-2.1c2 1.1 4.2 1.7 6.5 1.7 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1.2 1.3-3.8-.3-.4c-1.1-1.8-1.7-3.8-1.7-5.8C5.3 9.9 10.1 5.2 16 5.2s10.6 4.8 10.6 10.6S21.9 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const s=[...document.querySelectorAll('.opt input:checked')].map(i=>i.value);
+const n=document.getElementById('n').value.trim();
+let m=`Olá, "Barbearia Tesoura"!`.replace(/"/g,'');
+m=`Olá! Vim pelo site da `+"Barbearia Tesoura"+`.\nNome: ${n}\nServiços: ${s.length?s.join(', '):'quero ver as opções'}\nDia: ${document.getElementById('d').value} · ${document.getElementById('p').value}`;
+const o=document.getElementById('o').value.trim(); if(o) m+=`\nObs.: ${o}`;
+window.open('https://wa.me/5531995814333?text='+encodeURIComponent(m),'_blank');});
+</script>
+</body>
+</html>
