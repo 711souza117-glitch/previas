@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Meltz Sabores · Hamburgueria · Brumadinho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Kaushan+Script&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#8e2418;--wine2:#6d1a10;--gold:#f5b21b;--gold2:#ffcf4d;--ink:#140b08;--ink2:#1f1210;--cream:#fff4e0;--mut:#d6bfa8;--line:rgba(245,178,27,.18)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.sc{font-family:'Kaushan Script',cursive;color:var(--gold);font-weight:400}
+h1,h2,h3{font-weight:900;line-height:1.02}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;border-radius:60px;border:0;background:var(--gold);color:#3a0d06;font-weight:900;font-size:15px;transition:.25s;box-shadow:0 10px 30px rgba(245,178,27,.35)}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 0 0 6px rgba(245,178,27,.2),0 16px 44px rgba(245,178,27,.5)}
+.btn.out{background:transparent;color:var(--cream);border:2px solid rgba(255,244,224,.35);box-shadow:none}.btn.out:hover{border-color:var(--gold);color:var(--gold)}
+.logo{color:var(--gold)}
+/* NAV */
+nav{position:fixed;inset:0 0 auto;z-index:60;transition:.3s}
+nav.solid{background:rgba(109,26,16,.92);backdrop-filter:blur(10px);box-shadow:0 6px 30px rgba(0,0,0,.35)}
+nav .wrap{height:78px;display:flex;align-items:center;justify-content:space-between}
+nav .logo svg{width:70px;height:66px}
+.menu{display:flex;gap:28px;font-weight:700;font-size:14px}.menu a{opacity:.85}.menu a:hover{opacity:1;color:var(--gold)}
+.cartbtn{background:rgba(0,0,0,.25);border:1px solid var(--line);color:var(--cream);border-radius:40px;padding:11px 18px;font-weight:800;display:flex;gap:8px;align-items:center}
+.cartbtn i{font-style:normal;background:var(--gold);color:#3a0d06;border-radius:20px;padding:0 8px}
+/* HERO */
+.hero{min-height:100vh;background:radial-gradient(circle at 75% 45%,#b5301f 0,var(--wine) 35%,var(--wine2) 75%);position:relative;overflow:hidden;display:flex;align-items:center;padding:110px 0 120px}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,207,77,.12) 1.5px,transparent 1.5px);background-size:26px 26px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:30px;padding:7px 15px;font-size:13px;font-weight:700}
+.hero h1{font-size:clamp(44px,6.4vw,88px);text-transform:uppercase;margin:20px 0 6px;letter-spacing:-1px}
+.hero h1 .sc{display:block;text-transform:none;font-size:.78em;letter-spacing:0;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+.hero p{font-size:18px;color:#ffe3c9;max-width:470px;margin:14px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;margin-top:40px;flex-wrap:wrap}.facts b{display:block;font-size:26px;font-weight:900;color:var(--gold)}.facts span{font-size:13px;color:#ffd9b8}
+.stage{position:relative;display:grid;place-items:center;aspect-ratio:1}
+.stage .ring{position:absolute;inset:4%;border-radius:50%;border:2px dashed rgba(245,178,27,.45);animation:spin 40s linear infinite}
+.stage .plate{width:78%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--gold);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 14px rgba(245,178,27,.15);animation:float 6s ease-in-out infinite}
+.stage .plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.stage .badge{position:absolute;right:2%;top:6%;width:140px;height:140px;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:0 14px 40px rgba(0,0,0,.5);animation:spin 18s linear infinite}
+.stage .badge svg{width:100px}
+.stage .price{position:absolute;left:0;bottom:12%;background:var(--cream);color:var(--wine);border-radius:18px;padding:12px 18px;font-weight:900;box-shadow:0 14px 30px rgba(0,0,0,.35);animation:float 5s ease-in-out infinite reverse}
+.stage .price small{display:block;font-size:12px;color:#7a4a3a;font-weight:700}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-14px)}}
+.drip{position:absolute;left:0;right:0;bottom:-1px;height:90px;z-index:3}
+/* STRIP */
+.strip{background:var(--gold);color:#3a0d06;white-space:nowrap;overflow:hidden;padding:14px 0}
+.strip div{display:inline-block;animation:mq 30s linear infinite;font-weight:900;font-size:19px;text-transform:uppercase}
+.strip i{font-family:'Kaushan Script';font-style:normal;text-transform:none;margin:0 20px;font-weight:400;font-size:22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 0;position:relative}
+.head{text-align:center;max-width:660px;margin:0 auto 44px}
+.head .sc{font-size:30px}.head h2{font-size:clamp(36px,5vw,58px);text-transform:uppercase}.head p{color:var(--mut);margin-top:10px}
+/* PROMO */
+.promo{display:grid;grid-template-columns:1.1fr .9fr;border-radius:30px;overflow:hidden;background:var(--wine);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.promo .t{padding:46px}
+.promo .t h3{font-size:clamp(32px,4vw,48px);text-transform:uppercase}
+.promo .t .big{font-size:54px;font-weight:900;color:var(--gold);margin:14px 0}
+.promo .t .big small{font-size:16px;color:#ffd9b8;font-weight:700;margin-left:6px}
+.promo .ph{background:url(batata.jpg) center/cover;min-height:320px;position:relative}
+.promo .ph span{position:absolute;right:16px;bottom:16px;background:rgba(20,11,8,.85);border-radius:14px;padding:10px 14px;font-weight:800;font-size:14px}
+/* VALUES */
+.vals{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.val{background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:26px;transition:.3s}
+.val:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 0 40px rgba(245,178,27,.12)}
+.val em{font-style:normal;font-size:32px}.val b{display:block;font-size:18px;margin:10px 0 4px}.val span{color:var(--mut);font-size:14px}
+/* MENU */
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.tab{padding:11px 20px;border-radius:40px;border:1px solid var(--line);background:var(--ink2);color:var(--cream);font-weight:800;font-size:14px;transition:.2s}
+.tab.on{background:var(--gold);color:#3a0d06;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.item{background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px;transition:.3s;position:relative}
+.item:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.item h3{font-size:19px}.item p{color:var(--mut);font-size:14px;flex:1}
+.item .row{display:flex;justify-content:space-between;align-items:center}
+.item .pr{font-size:22px;font-weight:900;color:var(--gold)}
+.add{width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);color:#3a0d06;font-size:24px;font-weight:900;transition:.2s}.add:hover{transform:scale(1.1) rotate(90deg)}
+.item .q{position:absolute;top:14px;right:14px;background:#e6452c;color:#fff;border-radius:20px;font-size:12px;font-weight:800;padding:3px 9px;display:none}.item.has .q{display:block}
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.st{border-radius:24px;padding:30px;background:linear-gradient(160deg,var(--wine),var(--wine2));position:relative;overflow:hidden}
+.st b{font-family:'Kaushan Script';font-size:60px;color:var(--gold);line-height:1;font-weight:400}
+.st h4{font-size:20px;margin:6px 0}.st p{color:#ffd9b8;font-size:15px}
+/* INFO */
+.info{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:16px}
+.box{background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:28px}
+.box h3{font-size:22px;margin-bottom:14px}.box li{list-style:none;display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.box li span:last-child{color:var(--gold);font-weight:800}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:300px}.map iframe{width:100%;height:100%;min-height:300px;border:0;filter:sepia(.5) saturate(1.3) hue-rotate(-15deg) brightness(.9)}
+footer{text-align:center;padding:50px 0 130px;background:var(--wine2);color:#ffd9b8;font-size:14px}
+footer svg{width:120px;margin:0 auto 10px;display:block}
+/* CART */
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:#1a0f0c;border-left:1px solid var(--line);z-index:90;transform:translateX(105%);transition:.35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}.shade{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:80;opacity:0;pointer-events:none;transition:.3s}.shade.on{opacity:1;pointer-events:auto}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:var(--wine)}
+.dh h3{font-size:22px}.dh button{background:none;border:0;color:var(--cream);font-size:28px}
+.lines{flex:1;overflow:auto;padding:14px 22px}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line)}.ln small{color:var(--mut);display:block}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--ink2);color:var(--cream);font-weight:800}
+.df{padding:18px 22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.df input,.df select,.df textarea{width:100%;background:#120a08;border:1px solid var(--line);color:var(--cream);border-radius:12px;padding:12px;font:inherit;font-size:14px}
+.df .tot{display:flex;justify-content:space-between;font-size:22px;font-weight:900}.df .tot span:last-child{color:var(--gold)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.seg label{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;font-weight:800;font-size:14px;cursor:pointer}
+.seg input{display:none}.seg label:has(input:checked){border-color:var(--gold);color:var(--gold);background:rgba(245,178,27,.08)}
+.empty{color:var(--mut);text-align:center;margin-top:40px}
+.float{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(140%);z-index:70;transition:.35s}.float.on{transform:translateX(-50%)}
+.fab{position:fixed;right:20px;bottom:84px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.4);animation:wp 2.4s infinite}
+@keyframes wp{70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}.fab svg{width:30px;fill:#fff}
+.demo{position:fixed;left:12px;bottom:74px;z-index:50;font-size:11px;color:#ffd9b8;background:rgba(31,18,16,.92);border:1px solid var(--line);padding:6px 11px;border-radius:30px}
+.rv{opacity:0;transform:translateY(40px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:940px){.menu{display:none}.hero .wrap,.promo,.info{grid-template-columns:1fr}.stage{max-width:380px;margin:0 auto;order:-1}.grid,.vals{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}section{padding:76px 0}.promo .t{padding:30px}}
+@media(max-width:560px){.grid,.vals{grid-template-columns:1fr}.hero p{font-size:16px}.stage .badge{width:100px;height:100px}.stage .badge svg{width:72px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="lg" viewBox="86 124 736 691"><path fill="currentColor" fill-rule="evenodd" d="M451.0,809.1 L408.0,809.5 L387.0,807.3 L355.0,802.1 L321.0,792.5 L296.0,782.7 L252.0,760.2 L228.0,743.0 L201.0,720.4 L184.0,704.5 L167.4,686.0 L154.3,669.0 L138.5,644.0 L124.1,617.0 L115.5,596.0 L102.6,558.0 L96.0,525.0 L91.6,485.0 L91.6,450.0 L95.8,414.0 L100.6,389.0 L110.6,356.0 L120.5,331.0 L134.7,302.0 L154.1,272.0 L168.7,253.0 L190.0,229.5 L213.0,208.9 L243.0,186.3 L275.8,167.0 L322.0,146.8 L339.0,141.7 L368.0,135.6 L404.0,130.6 L454.0,130.5 L477.0,132.9 L523.0,143.3 L565.0,158.1 L610.3,181.0 L640.0,201.7 L673.0,230.7 L683.0,241.1 L690.9,252.0 L696.4,257.0 L699.0,262.6 L704.0,266.8 L708.0,276.9 L701.0,270.0 L697.6,263.0 L692.0,259.4 L674.4,239.0 L631.0,202.9 L606.0,186.9 L588.0,177.4 L540.0,158.1 L508.0,149.7 L487.0,146.7 L451.0,143.9 L421.0,144.5 L386.2,149.0 L353.0,157.2 L331.0,164.6 L310.0,172.4 L288.0,184.0 L247.0,210.0 L213.9,239.0 L187.0,268.8 L180.6,279.0 L172.0,289.1 L157.8,312.0 L143.0,343.0 L128.0,386.0 L118.7,437.0 L117.5,453.0 L117.6,488.0 L120.8,518.0 L125.1,543.0 L129.3,559.0 L139.3,588.0 L146.4,606.0 L159.5,632.0 L190.0,675.0 L203.0,690.5 L225.3,712.0 L264.0,741.8 L287.0,755.7 L307.0,765.4 L323.0,772.7 L347.0,781.1 L376.0,788.6 L404.0,794.0 L438.0,796.5 L485.0,794.0 L509.0,789.9 L540.0,781.4 L579.0,767.0 L598.0,757.7 L631.0,737.3 L654.0,719.4 L672.0,703.0 L693.0,678.8 L696.0,676.6 L698.0,677.0 L697.1,681.0 L693.0,686.9 L680.0,701.6 L673.8,706.0 L668.0,713.7 L654.0,727.0 L641.1,736.0 L626.8,748.0 L591.9,769.0 L555.3,786.0 L538.0,792.6 L518.0,798.3 L476.0,807.1 L451.0,809.1Z M655.0,656.1 L638.0,654.2 L633.0,651.1 L625.9,644.0 L621.6,633.0 L620.8,609.0 L626.4,589.0 L637.0,567.0 L653.0,546.0 L664.8,534.0 L680.0,523.3 L684.3,517.0 L684.0,513.0 L679.0,511.1 L657.0,519.4 L651.0,520.0 L643.8,516.0 L641.0,509.0 L646.0,491.0 L668.7,449.0 L678.6,426.0 L691.1,402.0 L692.1,399.0 L691.0,397.0 L656.0,413.3 L652.7,416.0 L652.9,418.0 L658.9,424.0 L659.6,429.0 L643.4,471.0 L628.0,501.3 L615.0,518.0 L609.0,522.0 L603.0,524.1 L595.0,524.5 L590.0,523.6 L585.0,521.1 L578.5,516.0 L571.6,500.0 L569.0,498.4 L567.0,500.0 L557.1,517.0 L549.0,526.0 L543.0,530.6 L529.0,538.0 L521.0,538.3 L510.0,535.5 L502.1,529.0 L493.0,518.9 L490.0,518.2 L468.4,546.0 L447.0,561.8 L438.0,565.3 L421.0,566.3 L406.0,562.3 L401.4,559.0 L391.8,545.0 L385.6,520.0 L385.6,487.0 L388.1,467.0 L395.1,447.0 L402.1,434.0 L415.0,421.0 L424.0,417.0 L431.0,415.6 L438.0,416.3 L448.0,420.2 L455.1,426.0 L459.6,432.0 L463.4,448.0 L463.3,459.0 L461.6,467.0 L457.5,479.0 L451.0,491.0 L444.1,499.0 L434.0,507.7 L421.0,511.8 L416.7,515.0 L415.9,519.0 L417.4,526.0 L423.0,535.5 L429.0,539.0 L435.0,538.7 L441.0,536.2 L452.5,528.0 L466.4,510.0 L478.4,488.0 L483.4,473.0 L483.3,463.0 L480.6,444.0 L480.5,415.0 L483.7,372.0 L487.7,347.0 L497.6,313.0 L503.0,303.9 L509.4,297.0 L513.0,294.8 L522.0,292.1 L528.0,291.9 L534.0,293.6 L541.8,299.0 L548.7,310.0 L551.9,324.0 L552.6,334.0 L554.0,336.9 L556.0,337.8 L576.0,333.2 L579.6,331.0 L581.3,327.0 L585.6,301.0 L589.0,295.9 L595.0,293.4 L603.0,294.1 L608.0,296.2 L610.9,299.0 L613.2,307.0 L614.0,322.0 L617.0,325.5 L621.0,325.8 L654.0,319.6 L664.0,319.7 L668.0,323.2 L669.7,334.0 L665.8,340.0 L653.0,346.0 L628.0,354.2 L615.0,357.2 L611.9,359.0 L609.3,363.0 L602.9,449.0 L603.9,481.0 L606.0,484.5 L610.0,483.3 L614.8,478.0 L621.6,462.0 L627.2,453.0 L631.6,441.0 L640.8,425.0 L646.6,418.0 L646.0,416.0 L636.0,412.0 L630.8,407.0 L629.3,396.0 L631.2,391.0 L636.0,388.4 L652.0,384.2 L669.0,375.9 L703.0,352.6 L713.0,348.5 L719.0,348.4 L726.0,351.5 L735.3,364.0 L736.1,370.0 L734.3,379.0 L724.7,402.0 L709.0,433.5 L693.2,461.0 L685.7,476.0 L685.2,480.0 L686.9,483.0 L690.0,484.4 L702.0,487.1 L724.0,489.7 L732.0,492.4 L735.8,496.0 L735.3,503.0 L737.0,505.5 L740.0,505.7 L748.0,502.3 L755.1,505.0 L756.4,508.0 L754.7,515.0 L760.7,524.0 L759.0,526.5 L751.0,529.1 L749.8,531.0 L750.8,534.0 L761.0,540.0 L792.0,551.6 L796.4,556.0 L796.4,559.0 L795.0,560.4 L787.0,560.4 L781.0,564.0 L775.0,563.4 L772.8,566.0 L775.0,569.8 L790.0,584.0 L793.9,591.0 L794.1,594.0 L792.0,596.3 L784.0,597.0 L781.8,599.0 L781.6,602.0 L785.6,613.0 L784.5,618.0 L782.0,621.5 L775.0,623.1 L763.0,619.5 L759.3,616.0 L757.0,604.6 L755.0,601.0 L751.0,599.9 L747.0,604.4 L744.5,604.0 L742.3,597.0 L738.3,590.0 L736.9,578.0 L734.0,572.0 L730.7,570.0 L717.0,567.7 L715.0,570.6 L712.7,583.0 L703.6,609.0 L687.4,636.0 L671.0,650.8 L655.0,656.1Z M371.0,648.0 L361.0,647.5 L352.0,643.6 L347.3,640.0 L338.3,625.0 L333.9,612.0 L329.6,571.0 L328.9,547.0 L329.6,504.0 L333.2,452.0 L332.0,443.3 L331.0,443.1 L328.8,447.0 L323.1,468.0 L313.9,523.0 L306.4,562.0 L304.5,567.0 L301.0,569.9 L295.0,572.4 L284.0,573.3 L273.5,569.0 L269.3,562.0 L266.6,539.0 L267.3,457.0 L266.5,447.0 L265.0,444.6 L259.8,462.0 L258.1,476.0 L255.8,484.0 L244.8,570.0 L241.8,604.0 L238.0,608.8 L228.0,611.5 L214.2,609.0 L209.5,605.0 L205.7,589.0 L203.5,552.0 L203.5,499.0 L205.5,427.0 L203.5,366.0 L201.0,364.1 L199.0,365.3 L190.3,388.0 L184.0,395.0 L179.0,395.3 L175.0,393.5 L170.2,387.0 L168.8,382.0 L173.3,366.0 L182.3,342.0 L192.3,327.0 L202.0,319.6 L210.0,317.6 L220.0,318.9 L224.8,323.0 L230.9,334.0 L233.6,346.0 L233.2,356.0 L235.4,366.0 L235.1,426.0 L237.0,430.9 L239.2,427.0 L245.8,388.0 L251.0,366.0 L258.7,343.0 L265.0,334.5 L276.0,331.0 L285.0,332.1 L293.0,337.3 L299.5,349.0 L300.4,362.0 L300.3,389.0 L296.6,419.0 L296.8,442.0 L298.0,444.1 L301.9,431.0 L314.1,370.0 L322.4,337.0 L330.6,316.0 L337.5,308.0 L352.0,304.7 L366.0,308.9 L373.4,317.0 L375.4,336.0 L374.4,363.0 L367.3,451.0 L364.7,471.0 L362.5,507.0 L362.5,564.0 L363.6,582.0 L368.8,614.0 L370.7,618.0 L373.0,619.0 L375.4,618.0 L383.0,606.3 L387.0,603.9 L392.0,604.7 L395.8,607.0 L397.4,610.0 L398.2,616.0 L395.6,626.0 L388.8,636.0 L381.0,643.6 L371.0,648.0Z M515.7,420.0 L520.4,410.0 L528.3,357.0 L528.2,339.0 L527.0,332.3 L525.0,329.8 L522.2,331.0 L520.9,334.0 L513.7,386.0 L512.4,418.0 L514.0,421.0 L515.7,420.0Z M530.2,508.0 L536.9,504.0 L545.4,494.0 L563.4,453.0 L569.6,445.0 L571.8,440.0 L572.7,435.0 L571.6,423.0 L575.5,377.0 L575.1,369.0 L572.0,365.5 L562.0,365.7 L555.0,363.0 L551.3,365.0 L548.9,383.0 L536.7,429.0 L525.8,455.0 L521.2,463.0 L517.7,473.0 L516.5,483.0 L518.0,491.0 L524.5,505.0 L527.0,507.5 L530.2,508.0Z M421.0,487.0 L429.0,478.0 L434.9,465.0 L436.0,450.0 L434.9,447.0 L432.0,445.2 L428.7,446.0 L425.4,450.0 L417.5,474.0 L416.2,485.0 L418.0,487.4 L421.0,487.0Z M654.0,629.0 L659.5,625.0 L666.4,616.0 L674.5,598.0 L685.0,555.0 L684.9,551.0 L683.0,548.9 L679.0,550.0 L665.0,563.1 L656.4,575.0 L647.1,593.0 L642.8,609.0 L643.0,622.0 L644.8,627.0 L647.0,629.2 L650.0,630.0 L654.0,629.0Z M814.0,558.4 L811.0,558.9 L808.0,557.5 L806.4,555.0 L807.2,552.0 L811.0,551.1 L814.7,553.0 L815.8,556.0 L814.0,558.4Z"/></symbol></defs></svg>
+
+<nav id="nav"><div class="wrap">
+ <a class="logo" href="#" aria-label="Meltz"><svg><use href="#lg"/></svg></a>
+ <div class="menu"><a href="#cardapio">Cardápio</a><a href="#promo">Promoção</a><a href="#como">Como pedir</a><a href="#contato">Contato</a></div>
+ <button class="cartbtn" onclick="openCart()">🛒 Pedido <i id="cnt">0</i></button>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="pill">📍 São Sebastião · Brumadinho</span>
+  <h1>Hamburgueria<span class="sc">Meltz Sabores</span></h1>
+  <p><b style="color:var(--gold)">Sabores que conectam.</b> Hambúrguer artesanal no pão brioche, hot dog, crepes e porções, feitos com capricho pra você pedir sem sair de casa.</p>
+  <div class="cta"><a class="btn" href="#cardapio">Montar meu pedido →</a><a class="btn out" href="#promo">Promoção de hoje</a></div>
+  <div class="facts"><div><b>40–50 min</b><span>tempo de entrega</span></div><div><b>R$ 7</b><span>entrega a partir de</span></div><div><b>+40</b><span>opções no cardápio</span></div></div>
+ </div>
+ <div class="stage"><div class="ring"></div><div class="plate"><img src="burger1.jpg" alt="Hambúrguer Meltz"></div><div class="badge logo"><svg><use href="#lg"/></svg></div><div class="price"><small>Melt Hot</small>R$ 37,00</div></div>
+</div>
+<svg class="drip" viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#f5b21b" d="M0 0H1440V30C1400 30 1395 70 1370 70S1345 30 1300 30 1260 85 1230 85 1200 30 1150 30 1110 55 1085 55 1060 30 1010 30 975 78 945 78 915 30 860 30 830 60 805 60 780 30 720 30 690 88 660 88 630 30 575 30 545 52 520 52 495 30 440 30 405 75 380 75 355 30 300 30 270 60 245 60 220 30 160 30 130 80 105 80 80 30 40 30 20 50 0 50Z"/></svg>
+</header>
+<div class="strip"><div>Melt Cheddar Bacon <i>Meltz</i> Cupim Supremo <i>Meltz</i> Meltz Sertão <i>Meltz</i> Whisky Meltz <i>Meltz</i> Crepes <i>Meltz</i> Melt Dog <i>Meltz</i> Melt Cheddar Bacon <i>Meltz</i> Cupim Supremo <i>Meltz</i> Meltz Sertão <i>Meltz</i> Whisky Meltz <i>Meltz</i> Crepes <i>Meltz</i> Melt Dog <i>Meltz</i></div></div>
+
+<section id="promo"><div class="wrap">
+ <div class="promo rv">
+  <div class="t"><span class="sc" style="font-size:30px">Sextou!</span><h3>2 Melt Cheddar Bacon</h3>
+   <p style="color:#ffd9b8;margin-top:10px">Pão brioche, hambúrguer artesanal, cheddar derretido, bacon crocante e baconese. Em dobro, pra dividir (ou não).</p>
+   <div class="big">R$ 70,00<small>os dois</small></div>
+   <button class="btn" onclick="add('Sextou - 2 Cheddar Bacon',70);openCart()">Quero a promoção</button></div>
+  <div class="ph"><span>🍟 Batata Super · R$ 40,00</span></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="vals rv">
+  <div class="val"><em>🍔</em><b>Hambúrguer artesanal</b><span>Carne da casa, no pão brioche.</span></div>
+  <div class="val"><em>🧀</em><b>Muito queijo</b><span>Cheddar, provolone, catupiry e coalho.</span></div>
+  <div class="val"><em>🌭</em><b>Muito além do burger</b><span>Hot dogs, crepes doces e salgados.</span></div>
+  <div class="val"><em>🛵</em><b>Peça pelo delivery</b><span>Entrega em Brumadinho a partir de R$ 7.</span></div>
+ </div>
+</div></section>
+
+<section id="cardapio" style="background:linear-gradient(180deg,var(--ink),#1c0e0b)"><div class="wrap">
+ <div class="head rv"><span class="sc">escolha o seu</span><h2>Cardápio Meltz</h2><p>Toque no <b style="color:var(--gold)">+</b> para adicionar. O pedido vai pronto, com o total, pro WhatsApp da Meltz.</p></div>
+ <div class="tabs rv" id="tabs"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="como"><div class="wrap">
+ <div class="head rv"><span class="sc">simples assim</span><h2>Como pedir</h2></div>
+ <div class="steps rv"><div class="st"><b>1</b><h4>Monte o pedido</h4><p>Escolha lanches, porções e bebidas no cardápio.</p></div><div class="st"><b>2</b><h4>Diga como quer</h4><p>Entrega ou retirada, endereço e forma de pagamento.</p></div><div class="st"><b>3</b><h4>Envie no WhatsApp</h4><p>A mensagem já sai pronta. É só confirmar com a Meltz.</p></div></div>
+</div></section>
+
+<section id="contato" style="padding-top:0"><div class="wrap info">
+ <div class="box rv"><h3>Horários</h3><ul><li><span>Segunda</span><span>18h – 22h</span></li><li><span>Terça</span><span>Fechado</span></li><li><span>Quarta a domingo</span><span>18h – 22h</span></li></ul></div>
+ <div class="box rv"><h3>Entrega</h3><ul><li><span>Taxa</span><span>a partir de R$ 7</span></li><li><span>Tempo médio</span><span>40–50 min</span></li></ul><p style="margin-top:16px;color:var(--mut);font-size:14px">Rua Pau Brasil, 30 · São Sebastião · Brumadinho – MG</p></div>
+ <div class="map rv"><iframe loading="lazy" src="https://www.google.com/maps?q=Meltz+Sabores+Hamburgueria,+R.+Pau+Brasil,+30+-+São+Sebastião,+Brumadinho&output=embed"></iframe></div>
+</div></section>
+
+<footer><span class="logo"><svg viewBox="86 124 736 691"><use href="#lg"/></svg></span>Sabores que conectam · © Meltz Sabores · Brumadinho, MG</footer>
+
+<button class="btn float" id="float" onclick="openCart()">Ver pedido · <span id="ftot">R$ 0,00</span></button>
+<div class="shade" id="shade" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer">
+ <div class="dh"><h3>Seu pedido</h3><button onclick="closeCart()">×</button></div>
+ <div class="lines" id="lines"></div>
+ <div class="df">
+  <input id="nome" placeholder="Seu nome">
+  <div class="seg"><label><input type="radio" name="tipo" value="Entrega" checked onchange="upd()"><span>🛵 Entrega</span></label><label><input type="radio" name="tipo" value="Retirada" onchange="upd()"><span>🏃 Retirada</span></label></div>
+  <input id="end" placeholder="Endereço completo (rua, nº, bairro)">
+  <select id="pag"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select>
+  <textarea id="obs" rows="2" placeholder="Observações (ex: sem tomate)"></textarea>
+  <div class="tot"><span>Total</span><span id="tot">R$ 0,00</span></div>
+  <small style="color:var(--mut)" id="taxa">+ taxa de entrega (a partir de R$ 7)</small>
+  <button class="btn" onclick="send()">Enviar pedido pelo WhatsApp</button>
+ </div>
+</aside>
+<div class="demo">Prévia de demonstração · criada por Ronaldo</div>
+<a class="fab" target="_blank" href="https://wa.me/5531971981437" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.5.7 4.9 2 7L3 29l6.5-2.1c2 1.1 4.2 1.7 6.5 1.7 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm5.8 15.3c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const WPP="5531971981437",LOJA="Meltz";
+const MENU={
+"Hambúrguer":[["Meltz Sertão","Brioche, hambúrguer artesanal, queijo coalho, mel, bacon e banana.",41],["4 Queijos","Brioche, hambúrguer artesanal, provolone, catupiry, cheddar e mussarela flambada.",40],["Cupim Supremo","Brioche, hambúrguer artesanal, cupim desfiado, mussarela, catupiry e maionese da casa.",45],["Valentina","Brioche, hambúrguer artesanal, catupiry, batata frita, ketchup e maionese.",34],["Melt Cheeseburger","Brioche, hambúrguer recheado com muçarela, muçarela derretida, alface e tomate.",28],["Melt Cheddar Bacon","Brioche, hambúrguer artesanal, cheddar, bacon crocante, baconese, alface e tomate.",40],["Melt Bacon²","Brioche, 2 hambúrgueres, dobro de cheddar e bacon, baconese e barbecue.",49],["Super Melt da Casa","Brioche, 2 hambúrgueres, dobro de muçarela, anéis de cebola, barbecue, alface e tomate.",49],["Melt Double Queijo","Brioche, hambúrguer, queijo empanado, cheddar, bacon e molho de abacaxi com pimenta.",46],["Melt Hot","Brioche, hambúrguer, catupiry, molho de abacaxi com pimenta, doritos, alface e tomate.",37],["ProvoMelt","Brioche, hambúrguer, muçarela, bacon crocante, molho de provolone, alface e tomate.",38],["Whisky Meltz","Brioche, hambúrguer, cheddar, bacon, molho de Jack Daniel's com abacaxi, alface e tomate.",40],["Linguiça Melt","Brioche, hambúrguer de linguiça, muçarela, cream cheese, doritos, alface e tomate.",36],["Melt Chicken","Pão, frango empanado, alface, tomate, catupiry e barbecue.",29],["Melt Lanche Feliz","Brioche, hambúrguer, cheddar + batata P, na caixinha especial.",32],["Pineapple Melt","O hambúrguer com toque de abacaxi da casa.",37]],
+"Hot dog":[["Melt Dog Super","2 salsichas, presunto, muçarela, bacon, frango, catupiry e batata palha.",30],["Melt Dog Duplo","2 salsichas, muçarela, catupiry, milho, alface e batata palha.",28],["Meltz Dog 4 Queijos","Salsicha, molho, milho, muçarela, catupiry, cream cheese e provolone.",24],["Melt Dog & Calabresa","Salsicha, molho, milho, catupiry e calabresa em cubos.",22],["Melt Dog Bacon & Chicken","Salsicha, molho, milho, frango, bacon e catupiry.",22],["Meltz Dog & Chicken","Salsicha, molho, milho, frango desfiado e catupiry.",19],["Meltz Dog Doritos","Salsicha, molho, milho, vinagrete, catupiry e doritos.",19],["Meltz Dog & Bacon","Salsicha, molho, milho, vinagrete, catupiry e bacon.",19],["Meltz Dog Catupiry","Salsicha, molho, milho, vinagrete, muçarela, catupiry e batata palha.",19],["Meltz Dog Tradicional","Salsicha, molho, milho, vinagrete e batata palha.",15]],
+"Crepes":[["Frango com Calabresa","Frango, calabresa, muçarela e catupiry.",35],["Frango com Bacon","Frango, bacon, muçarela e catupiry.",35],["Carne Seca","Carne seca, catupiry e mussarela.",30],["Frango com Catupiry","Frango, muçarela e catupiry.",30],["Lombinho Canadense","Lombo, queijo, catupiry e abacaxi.",28],["Calabresa","Calabresa, muçarela e catupiry.",27],["Pizza","Muçarela, catupiry, tomate, manjericão e orégano.",26],["Queijo com Milho","Muçarela, milho, catupiry e orégano.",24],["Ninho com Nutella","Leite Ninho e Nutella.",28],["Nutella do Amor","Nutella e morango.",25],["Ninho do Amor","Leite Ninho e morango.",25],["Doce com Morango","Doce de leite e morango.",25],["Doce com Abacaxi","Doce de leite e abacaxi.",25],["Ninho com Oreo","Leite Ninho e Oreo.",24],["Doce com Paçoca","Doce de leite e paçoca.",24],["Nutella Melt","Muçarela e Nutella.",23],["Churros","Doce de leite e canela.",19]],
+"Porções e combos":[["Batata Super","A torre de batata da casa.",40],["Batata Frita M","Porção média.",25],["Anéis de cebola","Porção de onion rings.",20],["Batata Frita P","Porção individual.",10],["Combo Show²","2 batatas P com cheddar + 2 refri lata.",35],["Combo Basic²","2 batatas P + 2 refri lata.",30],["Combo Show","Batata P com cheddar + 1 refri lata.",18],["Combo Basic","Batata P + 1 refri lata.",15]],
+"Bebidas":[["Milk Shake","Gelado e cremoso.",20],["Refrigerante 2L","",18],["Long Neck","",13],["Refrigerante 600ml","",12],["Skol Beats","",12],["Refrigerante lata","",8],["Suco lata","",8],["Água","",3]]};
+const fmt=v=>'R$ '+v.toFixed(2).replace('.',',');const $=id=>document.getElementById(id);
+const cart={};let cur=Object.keys(MENU)[0];
+function tabs(){$('tabs').innerHTML=Object.keys(MENU).map(k=>`<button class="tab ${k==cur?'on':''}" onclick="cur='${k}';tabs();grid()">${k}</button>`).join('')}
+function grid(){$('grid').innerHTML=MENU[cur].map(([n,d,p])=>`<div class="item ${cart[n]?'has':''}"><span class="q">${cart[n]?cart[n].q+'x':''}</span><h3>${n}</h3><p>${d||'&nbsp;'}</p><div class="row"><span class="pr">${fmt(p)}</span><button class="add" onclick="add('${n.replace(/'/g,"\\'")}',${p})">+</button></div></div>`).join('')}
+function add(n,p){cart[n]=cart[n]||{q:0,p};cart[n].q++;upd();grid()}
+function chg(n,d){cart[n].q+=d;if(cart[n].q<=0)delete cart[n];upd();grid()}
+function total(){return Object.values(cart).reduce((s,i)=>s+i.q*i.p,0)}
+function upd(){const ks=Object.keys(cart),c=ks.reduce((s,k)=>s+cart[k].q,0);$('cnt').textContent=c;$('ftot').textContent=fmt(total());$('tot').textContent=fmt(total());$('float').classList.toggle('on',c>0&&!$('drawer').classList.contains('on'));
+ $('lines').innerHTML=ks.length?ks.map(k=>`<div class="ln"><div><b>${k}</b><small>${fmt(cart[k].p)} cada</small></div><div class="qty"><button onclick="chg('${k.replace(/'/g,"\\'")}',-1)">−</button>${cart[k].q}<button onclick="chg('${k.replace(/'/g,"\\'")}',1)">+</button></div></div>`).join(''):'<p class="empty">Seu pedido está vazio.<br>Escolha algo gostoso no cardápio 🍔</p>';
+ const ent=document.querySelector('input[name=tipo]:checked').value=='Entrega';$('end').style.display=ent?'':'none';$('taxa').style.display=ent?'':'none'}
+function openCart(){$('drawer').classList.add('on');$('shade').classList.add('on');upd()}
+function closeCart(){$('drawer').classList.remove('on');$('shade').classList.remove('on');upd()}
+function send(){const ks=Object.keys(cart);if(!ks.length){alert('Adicione pelo menos um item 🙂');return}
+ const tipo=document.querySelector('input[name=tipo]:checked').value;
+ let m=`Olá ${LOJA}! Quero fazer um pedido pelo site:\n\n`+ks.map(k=>`${cart[k].q}x ${k} — ${fmt(cart[k].q*cart[k].p)}`).join('\n')+`\n\nTotal: ${fmt(total())}${tipo=='Entrega'?' + taxa de entrega':''}\nNome: ${$('nome').value||'-'}\n${tipo}${tipo=='Entrega'?': '+($('end').value||'-'):''}\nPagamento: ${$('pag').value}`+($('obs').value?`\nObs: ${$('obs').value}`:'');
+ open('https://wa.me/'+WPP+'?text='+encodeURIComponent(m),'_blank')}
+addEventListener('scroll',()=>$('nav').classList.toggle('solid',scrollY>40));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+tabs();grid();upd();
+</script>
+</body>
+</html>

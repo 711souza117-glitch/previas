@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Big Roger's Hamburgueria · Brumadinho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0a0a0a;--k2:#141414;--y:#ffc61a;--y2:#ffd84d;--w:#fafafa;--mut:#a8a8a8;--line:rgba(255,255,255,.09)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--k);color:var(--w);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.slab{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;letter-spacing:.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:10px;border:0;background:var(--y);color:#111;font-weight:900;font-size:15px;transition:.25s;box-shadow:0 6px 0 #b38800,0 14px 30px rgba(255,198,26,.25)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #b38800,0 18px 40px rgba(255,198,26,.4)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #b38800}
+.btn.out{background:transparent;color:var(--w);border:2px solid rgba(255,255,255,.3);box-shadow:none}
+/* LOGO */
+.lg{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.lg b{font-family:'Alfa Slab One';font-weight:400;color:var(--w);font-size:26px;letter-spacing:1px;-webkit-text-stroke:1px #000;text-shadow:3px 3px 0 var(--y)}
+.lg small{background:var(--w);color:#000;font-weight:900;font-size:9px;letter-spacing:3px;padding:2px 8px;margin-top:4px}
+nav{position:fixed;inset:0 0 auto;z-index:60;transition:.3s}
+nav.solid{background:rgba(10,10,10,.92);backdrop-filter:blur(10px);border-bottom:3px solid var(--y)}
+nav .wrap{height:76px;display:flex;align-items:center;justify-content:space-between}
+.menu{display:flex;gap:28px;font-weight:700;font-size:14px;color:var(--mut)}.menu a:hover{color:var(--y)}
+.cartbtn{background:var(--k2);border:1px solid var(--line);color:var(--w);border-radius:10px;padding:11px 16px;font-weight:800;display:flex;gap:8px;align-items:center}
+.cartbtn i{font-style:normal;background:var(--y);color:#000;border-radius:20px;padding:0 8px}
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 0 70px;position:relative;overflow:hidden;background:radial-gradient(circle at 70% 50%,rgba(255,198,26,.16),transparent 45%),var(--k)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 40px,rgba(255,198,26,.025) 40px 80px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.late{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:#000;font-weight:900;font-size:13px;padding:7px 14px;border-radius:6px;transform:rotate(-2deg)}
+.hero h1{font-family:'Alfa Slab One';font-weight:400;font-size:clamp(56px,8.6vw,120px);line-height:.92;margin:22px 0 8px;color:var(--w);-webkit-text-stroke:2px #000;text-shadow:6px 6px 0 var(--y)}
+.hero .sub{display:inline-block;background:var(--w);color:#000;font-weight:900;letter-spacing:6px;padding:6px 16px;font-size:clamp(13px,1.6vw,18px)}
+.hero p{color:#cfcfcf;font-size:18px;max-width:480px;margin:24px 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.facts{display:flex;gap:30px;margin-top:40px;flex-wrap:wrap}.facts b{display:block;font-family:'Alfa Slab One';font-weight:400;font-size:26px;color:var(--y)}.facts span{font-size:13px;color:var(--mut)}
+/* BURGER ILLUSTRATION */
+.bstack{position:relative;width:min(420px,88%);margin:0 auto;aspect-ratio:1}
+.bstack:before{content:"";position:absolute;inset:8%;border-radius:50%;background:var(--y);box-shadow:0 0 80px rgba(255,198,26,.45);animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.bstack svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bstack .l{animation:drop .9s cubic-bezier(.3,1.5,.5,1) both}
+.bstack .l1{animation-delay:.9s}.bstack .l2{animation-delay:.75s}.bstack .l3{animation-delay:.6s}.bstack .l4{animation-delay:.45s}.bstack .l5{animation-delay:.3s}.bstack .l6{animation-delay:.15s}
+@keyframes drop{from{transform:translateY(-120px);opacity:0}to{transform:none;opacity:1}}
+.bstack .all{animation:bob 4s ease-in-out 1.8s infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.sticker{position:absolute;right:0;top:4%;background:var(--w);color:#000;border-radius:50%;width:120px;height:120px;display:grid;place-items:center;text-align:center;font-weight:900;font-size:13px;line-height:1.1;transform:rotate(12deg);box-shadow:0 10px 30px rgba(0,0,0,.5);border:4px dashed #000}
+.sticker b{font-family:'Alfa Slab One';font-weight:400;font-size:24px;display:block}
+/* STRIP */
+.strip{background:var(--y);color:#000;overflow:hidden;white-space:nowrap;padding:14px 0;border-block:3px solid #000}
+.strip div{display:inline-block;animation:mq 26s linear infinite;font-family:'Alfa Slab One';font-size:20px}
+.strip span{margin:0 20px}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 0}
+.head{text-align:center;max-width:640px;margin:0 auto 46px}
+.head .tag{display:inline-block;background:var(--y);color:#000;font-weight:900;font-size:12px;letter-spacing:3px;padding:5px 12px;transform:rotate(-1.5deg)}
+.head h2{font-family:'Alfa Slab One';font-weight:400;font-size:clamp(36px,5vw,58px);margin-top:14px;line-height:1.05}
+.head p{color:var(--mut);margin-top:10px}
+/* CATS */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{background:var(--k2);border:2px solid var(--line);border-radius:18px;padding:28px 22px;text-align:center;transition:.3s;position:relative;overflow:hidden}
+.cat:hover{border-color:var(--y);transform:translateY(-6px) rotate(-.5deg);box-shadow:8px 8px 0 var(--y)}
+.cat .e{font-size:54px;display:block;margin-bottom:10px;transition:.4s}.cat:hover .e{transform:scale(1.15) rotate(-8deg)}
+.cat h3{font-family:'Alfa Slab One';font-weight:400;font-size:22px}.cat p{color:var(--mut);font-size:14px;margin-top:6px}
+/* WHY */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.why .card{background:var(--y);color:#000;border-radius:24px;padding:40px;position:relative;box-shadow:12px 12px 0 #000,12px 12px 0 2px var(--y)}
+.why .card h3{font-family:'Alfa Slab One';font-weight:400;font-size:34px;line-height:1.05}
+.why .card p{margin-top:14px;font-weight:600}
+.why ul{list-style:none}.why li{display:flex;gap:16px;padding:20px 0;border-bottom:1px dashed var(--line)}
+.why li i{font-style:normal;font-size:28px}.why li b{display:block;font-size:18px}.why li span{color:var(--mut);font-size:15px}
+/* BUILDER */
+.builder{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;background:var(--k2);border:2px solid var(--line);border-radius:24px;padding:34px}
+.lbl{display:block;font-size:12px;letter-spacing:3px;font-weight:900;color:var(--y);margin:2px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{padding:11px 16px;border-radius:10px;border:2px solid var(--line);background:#0e0e0e;color:var(--w);font-weight:800;font-size:14px;transition:.2s}
+.chip.on{background:var(--y);color:#000;border-color:var(--y)}
+input,select,textarea{width:100%;background:#0e0e0e;border:2px solid var(--line);color:var(--w);border-radius:10px;padding:13px;font:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--y)}
+.row2{display:grid;grid-template-columns:1fr 110px;gap:10px;margin-bottom:14px}
+.ticket{background:var(--w);color:#000;border-radius:16px;padding:24px;position:relative;display:flex;flex-direction:column}
+.ticket:before,.ticket:after{content:"";position:absolute;left:-10px;width:20px;height:20px;border-radius:50%;background:var(--k2);top:70px}.ticket:after{left:auto;right:-10px}
+.ticket h4{font-family:'Alfa Slab One';font-weight:400;font-size:22px;border-bottom:2px dashed #000;padding-bottom:10px;margin-bottom:10px}
+.tl{flex:1;font-size:15px;min-height:120px}
+.tl div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dotted #999}
+.tl button{background:none;border:0;font-weight:900;color:#c00}
+.tl .empty{color:#777}
+.ticket .note{font-size:12px;color:#555;margin:10px 0}
+/* INFO */
+.info{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}
+.box{background:var(--k2);border:2px solid var(--line);border-radius:20px;padding:30px}
+.box h3{font-family:'Alfa Slab One';font-weight:400;font-size:26px;margin-bottom:14px}
+.box li{list-style:none;display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line)}.box li span:last-child{color:var(--y);font-weight:800}
+.map{border-radius:20px;overflow:hidden;border:2px solid var(--line);min-height:320px}.map iframe{width:100%;height:100%;min-height:320px;border:0;filter:grayscale(1) invert(.92)}
+footer{text-align:center;padding:50px 0 130px;border-top:3px solid var(--y);color:var(--mut);font-size:14px}
+.fab{position:fixed;right:20px;bottom:84px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.4);animation:wp 2.4s infinite}
+@keyframes wp{70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}.fab svg{width:30px;fill:#fff}
+.demo{position:fixed;left:12px;bottom:74px;z-index:50;font-size:11px;color:var(--mut);background:rgba(20,20,20,.92);border:1px solid var(--line);padding:6px 11px;border-radius:30px}
+.rv{opacity:0;transform:translateY(40px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:940px){.menu{display:none}.hero .wrap,.why,.builder,.info{grid-template-columns:1fr}.bstack{max-width:320px;order:-1}.cats{grid-template-columns:1fr 1fr}section{padding:76px 0}.builder{padding:22px}.sticker{width:96px;height:96px;font-size:11px}.sticker b{font-size:19px}}
+@media(max-width:520px){.cats{grid-template-columns:1fr}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+ <a class="lg" href="#"><b>BIG ROGER'S</b><small>HAMBURGUERIA</small></a>
+ <div class="menu"><a href="#cardapio">Cardápio</a><a href="#casa">A casa</a><a href="#pedir">Pedir</a><a href="#contato">Contato</a></div>
+ <a class="cartbtn" href="#pedir">🛒 Pedido <i id="cnt">0</i></a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="late">🌙 Aberto todo dia até 23h30</span>
+  <h1>BIG<br>ROGER'S</h1>
+  <span class="sub">HAMBURGUERIA · DELIVERY</span>
+  <p>Lanche grande, bem servido e feito na hora. Hambúrguer, sanduíche, omelete e macarrão na chapa, no Ipiranga, atrás do Super Luna.</p>
+  <div class="cta"><a class="btn" href="#pedir">Fazer meu pedido →</a><a class="btn out" href="#cardapio">Ver o que tem</a></div>
+  <div class="facts"><div><b>18h–23h30</b><span>todos os dias</span></div><div><b>Delivery</b><span>e comer no local</span></div><div><b>Centro</b><span>Ipiranga, Brumadinho</span></div></div>
+ </div>
+ <div class="bstack">
+  <svg viewBox="0 0 400 400"><g class="all">
+   <g class="l l1"><path d="M90 300 Q90 335 130 335 H270 Q310 335 310 300 Z" fill="#e8a54a"/><path d="M90 300 H310" stroke="#c9822b" stroke-width="6"/></g>
+   <g class="l l2"><rect x="80" y="262" width="240" height="40" rx="20" fill="#5a2e17"/><rect x="88" y="268" width="224" height="10" rx="5" fill="#7a4224" opacity=".7"/></g>
+   <g class="l l3"><path d="M78 262 L322 262 L300 278 L278 262 L256 284 L232 262 L206 280 L182 262 L156 284 L132 262 L108 278 Z" fill="#ffc61a"/></g>
+   <g class="l l4"><path d="M72 250 C100 226 130 262 160 240 C190 222 210 260 240 240 C270 222 300 258 328 248 L328 262 H72 Z" fill="#4caf50"/></g>
+   <g class="l l5"><rect x="96" y="226" width="96" height="22" rx="11" fill="#e53935"/><rect x="208" y="226" width="96" height="22" rx="11" fill="#e53935"/></g>
+   <g class="l l6"><path d="M80 228 C80 140 130 98 200 98 C270 98 320 140 320 228 Z" fill="#f0a94b"/><path d="M110 200 C116 150 150 120 200 116" stroke="#fff" stroke-opacity=".35" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <g fill="#fff3d6"><ellipse cx="160" cy="140" rx="7" ry="4" transform="rotate(-20 160 140)"/><ellipse cx="200" cy="128" rx="7" ry="4"/><ellipse cx="240" cy="142" rx="7" ry="4" transform="rotate(20 240 142)"/><ellipse cx="180" cy="168" rx="7" ry="4" transform="rotate(-10 180 168)"/><ellipse cx="224" cy="170" rx="7" ry="4" transform="rotate(15 224 170)"/><ellipse cx="270" cy="180" rx="7" ry="4" transform="rotate(25 270 180)"/><ellipse cx="132" cy="182" rx="7" ry="4" transform="rotate(-25 132 182)"/></g></g>
+  </g></svg>
+  <div class="sticker"><div><b>BIG</b>de verdade</div></div>
+ </div>
+</div></header>
+<div class="strip"><div><span>HAMBÚRGUER</span>★<span>SANDUÍCHES</span>★<span>OMELETES</span>★<span>MACARRÃO NA CHAPA</span>★<span>DELIVERY</span>★<span>HAMBÚRGUER</span>★<span>SANDUÍCHES</span>★<span>OMELETES</span>★<span>MACARRÃO NA CHAPA</span>★<span>DELIVERY</span>★</div></div>
+
+<section id="cardapio"><div class="wrap">
+ <div class="head rv"><span class="tag">O QUE TEM</span><h2>Fome de verdade<br>pede Big Roger's</h2><p>Do hambúrguer caprichado ao macarrão na chapa: tem opção pra todo tipo de fome.</p></div>
+ <div class="cats rv">
+  <div class="cat"><span class="e">🍔</span><h3>Hambúrgueres</h3><p>Grandes, com bacon crocante, ovo, cheddar e o que mais você pedir.</p></div>
+  <div class="cat"><span class="e">🥪</span><h3>Sanduíches</h3><p>Com picanha, frango desfiado e outras carnes.</p></div>
+  <div class="cat"><span class="e">🍳</span><h3>Omeletes</h3><p>Recheados e bem servidos, uma opção diferente pra noite.</p></div>
+  <div class="cat"><span class="e">🍝</span><h3>Macarrão na chapa</h3><p>Salteado na hora, direto da chapa pro prato.</p></div>
+ </div>
+</div></section>
+
+<section id="casa" style="padding-top:0"><div class="wrap why">
+ <div class="card rv"><h3>Do Roger pra você.</h3><p>Uma hamburgueria de família, com o Roger e a esposa no comando. Recebem todo mundo com atenção, servem lanche grande e ficam abertos até mais tarde do que quase todo mundo no centro.</p></div>
+ <ul class="rv">
+  <li><i>🌙</i><div><b>Aberto até 23h30</b><span>Um dos poucos lugares do centro abertos até tarde.</span></div></li>
+  <li><i>🍔</i><div><b>Lanche grande</b><span>Tamanho de quem chega com fome.</span></div></li>
+  <li><i>🛵</i><div><b>Delivery</b><span>Peça pelo WhatsApp e receba em casa.</span></div></li>
+  <li><i>📺</i><div><b>Pra comer no local</b><span>Mesas, TV e geladeira cheia.</span></div></li>
+ </ul>
+</div></section>
+
+<section id="pedir" style="padding-top:0"><div class="wrap">
+ <div class="head rv"><span class="tag">PEÇA AQUI</span><h2>Monte seu pedido</h2><p>Escolha a categoria, diga qual lanche quer e adicione. O pedido vai pronto pro WhatsApp do Big Roger's.</p></div>
+ <div class="builder rv">
+  <div>
+   <span class="lbl">1 · CATEGORIA</span>
+   <div class="chips" id="chips"><button class="chip on">Hambúrguer</button><button class="chip">Sanduíche</button><button class="chip">Omelete</button><button class="chip">Macarrão na chapa</button><button class="chip">Bebida</button></div>
+   <span class="lbl">2 · QUAL E QUANTOS</span>
+   <div class="row2"><input id="sabor" placeholder="Ex: com bacon e ovo, sem cebola"><select id="qtd"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+   <button class="btn" style="width:100%" onclick="addLine()">+ Adicionar ao pedido</button>
+   <span class="lbl" style="margin-top:24px">3 · ENTREGA</span>
+   <input id="nome" placeholder="Seu nome" style="margin-bottom:10px">
+   <select id="tipo" onchange="document.getElementById('end').style.display=this.value=='Entrega'?'':'none'" style="margin-bottom:10px"><option>Entrega</option><option>Retirada</option><option>Comer no local</option></select>
+   <input id="end" placeholder="Endereço (rua, nº, bairro)">
+  </div>
+  <div class="ticket"><h4>🧾 SEU PEDIDO</h4><div class="tl" id="tl"><span class="empty">Nada por aqui ainda…</span></div><p class="note">Valores e taxa de entrega são confirmados pelo Big Roger's no WhatsApp.</p><button class="btn" onclick="send()">Enviar pelo WhatsApp</button></div>
+ </div>
+</div></section>
+
+<section id="contato" style="padding-top:0"><div class="wrap info">
+ <div class="box rv"><h3>Onde e quando</h3><ul><li><span>Todos os dias</span><span>18h – 23h30</span></li><li><span>WhatsApp</span><span>(31) 97110-3656</span></li></ul>
+  <p style="color:var(--mut);margin:18px 0">Rua Maestro Geraldo Cordeiro dos Santos, 80 · Ipiranga · Brumadinho (atrás do Super Luna)</p>
+  <a class="btn" target="_blank" href="https://wa.me/5531971103656">Chamar no WhatsApp</a></div>
+ <div class="map rv"><iframe loading="lazy" src="https://www.google.com/maps?q=Big+Roger's,+R.+Maestro+Geraldo+Cordeiro+dos+Santos,+80+-+Ipiranga,+Brumadinho&output=embed"></iframe></div>
+</div></section>
+
+<footer><span class="lg" style="margin-bottom:12px"><b>BIG ROGER'S</b><small>HAMBURGUERIA</small></span><br>© Big Roger's · Brumadinho, MG</footer>
+<div class="demo">Prévia de demonstração · criada por Ronaldo</div>
+<a class="fab" target="_blank" href="https://wa.me/5531971103656" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.5.7 4.9 2 7L3 29l6.5-2.1c2 1.1 4.2 1.7 6.5 1.7 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm5.8 15.3c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+const WPP="5531971103656";const $=id=>document.getElementById(id);let cat='Hambúrguer';const lines=[];
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');cat=c.textContent});
+function render(){$('cnt').textContent=lines.reduce((s,l)=>s+l.q,0);$('tl').innerHTML=lines.length?lines.map((l,i)=>`<div><span>${l.q}x ${l.c}${l.s?' — '+l.s:''}</span><button onclick="lines.splice(${i},1);render()">×</button></div>`).join(''):'<span class="empty">Nada por aqui ainda…</span>'}
+function addLine(){lines.push({c:cat,s:$('sabor').value.trim(),q:+$('qtd').value});$('sabor').value='';render()}
+function send(){if(!lines.length){alert('Adicione pelo menos um item 🙂');return}
+ const t=$('tipo').value;const m=`Olá Big Roger's! Quero fazer um pedido pelo site:\n\n`+lines.map(l=>`${l.q}x ${l.c}${l.s?' ('+l.s+')':''}`).join('\n')+`\n\nNome: ${$('nome').value||'-'}\n${t}${t=='Entrega'?': '+($('end').value||'-'):''}\n\nPode me passar o valor?`;
+ open('https://wa.me/'+WPP+'?text='+encodeURIComponent(m),'_blank')}
+addEventListener('scroll',()=>$('nav').classList.toggle('solid',scrollY>40));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
