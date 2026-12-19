@@ -1,0 +1,63 @@
+{
+ "name": "Insano Açaí Brumadinho",
+ "title": "Insano Açaí Brumadinho · Açaí, potes e sobremesas insanas",
+ "description": "Insano Açaí Brumadinho: açaí e sobremesas caprichadas na Av. Vigilato Rodrigues Braga, 261 - Centro. Monte seu pedido e mande pelo WhatsApp.",
+ "logo": "logo.png",
+ "logo_bg": "transparent",
+ "accent": "#f7c81e",
+ "accent2": "#7b2fa0",
+ "bg": "#160a1d",
+ "bg2": "#24132e",
+ "btn_text": "#2a1030",
+ "whatsapp": "5531996297968",
+ "nav": [["Delícias","cardapio"],["Monte o seu","monte"],["Como pedir","como"],["Contato","contato"]],
+ "nav_cta": "Pedir agora",
+ "tag": "Brumadinho · Centro",
+ "h1": "Açaí e sobremesas <span class=\"hl\">insanas</span>, do jeito que você quiser",
+ "lead": "Potes caprichados, chantilly, morango, chocolate e muito mais. Monte seu pedido aqui e ele chega pronto no WhatsApp do Insano.",
+ "cta1": "Montar meu pedido",
+ "stats": [["4,6 ★","no Google"],["100+","avaliações"],["@insanobrum","no Instagram"]],
+ "hero_img": "fachada.jpg",
+ "marquee": ["Açaí no pote","Chantilly","Morango","Gotas de chocolate","Confetes","Sorvete","Peça pelo WhatsApp"],
+ "about_kicker": "Por que é insano",
+ "about_title": "Sobremesa que dá vontade só de olhar",
+ "about_text": "No coração de Brumadinho, o Insano monta potes e taças cheios de camadas, frutas e coberturas — pra comer ali com a família ou levar pra casa.",
+ "highlights": [
+  {"icon":"🍇","title":"Açaí cremoso","text":"Base bem batida e acompanhamentos generosos."},
+  {"icon":"🍓","title":"Potes montados","text":"Chantilly, morango e chocolate em camadas que impressionam."},
+  {"icon":"🍨","title":"Sorvetes e taças","text":"Opções pra quem prefere um geladinho diferente."},
+  {"icon":"👨‍👩‍👧","title":"Ambiente pra família","text":"Mesinhas na loja pra aproveitar com calma."}
+ ],
+ "gallery": [
+  {"src":"pote.jpg","alt":"Pote Insano com morango"},
+  {"src":"morango.jpg","alt":"Chantilly com morango e chocolate"},
+  {"src":"colher.jpg","alt":"Colher recheada com confetes"},
+  {"src":"fachada.jpg","alt":"Nossa loja no Centro"}
+ ],
+ "items_kicker": "Delícias",
+ "items_title": "O que tem no Insano",
+ "items_note": "Tamanhos e valores: é só chamar no WhatsApp.",
+ "items": [
+  {"title":"Açaí","list":[["Açaí no copo"],["Açaí no pote"],["Açaí com frutas"]]},
+  {"title":"Sobremesas","list":[["Pote com chantilly e morango"],["Taça com confetes"],["Sobremesa com chocolate"]]},
+  {"title":"Gelados","list":[["Sorvetes"],["Copos especiais"],["Novidades da semana"]]}
+ ],
+ "simulator": {
+  "kicker":"Monte o seu","title":"Monte seu açaí insano","text":"Escolha tudo aqui e mande o pedido direto pro WhatsApp da loja.",
+  "groups":[
+   {"label":"Tamanho","single":true,"options":["Pequeno","Médio","Grande"]},
+   {"label":"Frutas","options":["Morango","Banana","Kiwi"]},
+   {"label":"Coberturas","options":["Chantilly","Leite condensado","Calda de chocolate","Creme de avelã"]},
+   {"label":"Crocantes","options":["Gotas de chocolate","Confete","Amendoim","Granola","Leite em pó"]},
+   {"label":"Como prefere","single":true,"options":["Retirar na loja","Entrega"]}
+  ],
+  "summary_title":"Seu pedido","extra_fields":["Endereço (se for entrega)"],
+  "button":"Enviar pedido no WhatsApp","msg_intro":"Olá, Insano Açaí! Vim pelo site e quero fazer um pedido."
+ },
+ "steps": [["Monte","Escolha tamanho, frutas e coberturas."],["Envie","O pedido vai prontinho pro WhatsApp."],["Confirme","A loja confirma valor e tempo."],["Aproveite","Na loja ou em casa."]],
+ "steps_title": "Pedir é rapidinho",
+ "info": [["Endereço","Av. Vigilato Rodrigues Braga, 261 - Centro, Brumadinho - MG"],["WhatsApp","(31) 99629-7968"],["Instagram","@insanobrum"],["Horário","Consulte pelo WhatsApp"]],
+ "form_placeholder": "Dúvida, encomenda, sugestão…",
+ "map_q": "Insano Açai Brumadinho, Av. Vigilato Rodrigues Braga 261, Brumadinho MG",
+ "footer_addr": "Av. Vigilato Rodrigues Braga, 261 - Centro, Brumadinho/MG"
+}

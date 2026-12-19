@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Insano Açaí Brumadinho · Açaí, potes e sobremesas insanas</title>
+<meta name="description" content="Insano Açaí Brumadinho: açaí e sobremesas caprichadas na Av. Vigilato Rodrigues Braga, 261 - Centro. Monte seu pedido e mande pelo WhatsApp.">
+<meta property="og:title" content="Insano Açaí Brumadinho · Açaí, potes e sobremesas insanas">
+<meta property="og:description" content="Insano Açaí Brumadinho: açaí e sobremesas caprichadas na Av. Vigilato Rodrigues Braga, 261 - Centro. Monte seu pedido e mande pelo WhatsApp.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--a:#f7c81e;--a2:#7b2fa0;--bg:#160a1d;--bg2:#24132e;--t:#f4f1f8;--m:#b8aec6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+h1,h2,h3,.head{font-family:'Montserrat',Montserrat,sans-serif}
+
+.wrap{width:min(1140px,92%);margin:auto}
+nav{position:fixed;inset:0 0 auto;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff12}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.5px}
+nav .brand img{height:46px;width:auto;background:#fff;border-radius:12px;padding:4px 8px}
+nav .links{display:flex;gap:26px;font-weight:600;font-size:.92rem}nav .links a:hover{color:var(--a)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--a);color:#2a1030;font-weight:800;padding:14px 26px;border-radius:999px;box-shadow:0 0 28px color-mix(in srgb,var(--a) 55%,transparent);transition:.25s;border:0;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 44px var(--a)}
+.btn.ghost{background:transparent;color:var(--t);border:2px solid #ffffff30;box-shadow:none}
+header{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a) 38%,transparent),transparent 65%);top:-160px;right:-200px;animation:float 9s ease-in-out infinite}
+header:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a2) 30%,transparent),transparent 65%);bottom:-200px;left:-160px;animation:float 11s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(30px,40px) scale(1.08)}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;position:relative;z-index:2}
+.tag{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--a) 60%,transparent);color:var(--a);font-weight:700;font-size:.82rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.2rem);line-height:1.04;font-weight:900;margin-bottom:18px}
+.hero h1 .hl{color:var(--a);text-shadow:0 0 30px color-mix(in srgb,var(--a) 60%,transparent)}
+.hero p.lead{color:var(--m);font-size:1.1rem;max-width:540px;margin-bottom:30px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-logo{background:transparent;border-radius:28px;padding:28px;box-shadow:0 30px 80px #0008,0 0 60px color-mix(in srgb,var(--a) 35%,transparent);animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) rotate(-1deg)}}
+.hero-side{display:grid;gap:18px}
+.hero-photo img{border-radius:22px;aspect-ratio:16/10;object-fit:cover;width:100%;border:1px solid #ffffff18}
+.stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}.stats b{display:block;font-size:1.7rem;font-weight:900;color:var(--a)}.stats span{color:var(--m);font-size:.85rem}
+.marquee{background:var(--a);color:#2a1030;overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:900;text-transform:uppercase;letter-spacing:1px;transform:rotate(-1.2deg);margin:10px -10px}
+.marquee div{display:inline-block;animation:mq 28s linear infinite}.marquee span{margin:0 18px}.marquee .dot{opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.title{text-align:center;margin-bottom:52px}.title small{color:var(--a);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+.title h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:900;line-height:1.1;margin-top:8px}.title p{color:var(--m);max-width:620px;margin:12px auto 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:var(--bg2);border:1px solid #ffffff12;border-radius:22px;padding:30px;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:var(--a);box-shadow:0 18px 50px #0007,0 0 30px color-mix(in srgb,var(--a) 30%,transparent)}
+.card .ic{font-size:2rem;margin-bottom:12px}.card h3{font-size:1.15rem;margin-bottom:8px;font-weight:800}.card p{color:var(--m);font-size:.95rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gallery figure{border-radius:20px;overflow:hidden;position:relative;background:var(--bg2)}
+.gallery img{aspect-ratio:1;object-fit:cover;width:100%;transition:.5s}.gallery figure:hover img{transform:scale(1.07)}
+.gallery figcaption{position:absolute;inset:auto 0 0;padding:14px 16px;background:linear-gradient(transparent,#000c);font-weight:700;font-size:.9rem}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.menu-col{background:var(--bg2);border-radius:22px;padding:28px;border:1px solid #ffffff12}
+.menu-col h3{color:var(--a);font-size:1.2rem;margin-bottom:14px;font-weight:900}
+.menu-col li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #ffffff18}
+.menu-col li em{font-style:normal;color:var(--a);font-weight:800;white-space:nowrap}
+.sim{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;background:var(--bg2);border-radius:28px;padding:36px;border:1px solid color-mix(in srgb,var(--a) 35%,transparent);box-shadow:0 0 60px color-mix(in srgb,var(--a) 15%,transparent)}
+.sim-group{margin-bottom:22px}.sim-group h4{font-weight:800;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip input{display:none}
+.chip span{display:inline-block;padding:9px 16px;border-radius:999px;border:1.5px solid #ffffff28;cursor:pointer;font-weight:600;font-size:.9rem;transition:.2s}
+.chip input:checked+span{background:var(--a);border-color:var(--a);color:#2a1030;box-shadow:0 0 18px color-mix(in srgb,var(--a) 60%,transparent)}
+.resumo{background:var(--bg);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.resumo h4{font-weight:900;color:var(--a)}#res{color:var(--m);font-size:.95rem;white-space:pre-line;min-height:80px}
+.resumo input,.resumo select,.form input,.form textarea,.form select{width:100%;padding:13px 15px;border-radius:12px;border:1px solid #ffffff22;background:#ffffff0a;color:var(--t);font-family:inherit;font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.step{padding:28px;border-radius:22px;background:var(--bg2);border:1px solid #ffffff12;position:relative}
+.step b{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--a);color:#2a1030;font-weight:900;margin-bottom:14px;box-shadow:0 0 20px var(--a)}
+.step h3{font-weight:800;margin-bottom:6px}.step p{color:var(--m);font-size:.95rem}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.info{background:var(--bg2);border-radius:22px;padding:30px;border:1px solid #ffffff12}
+.info li{list-style:none;display:grid;grid-template-columns:110px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid #ffffff12}.info .k{color:var(--a);font-weight:800}
+.form{display:grid;gap:12px;background:var(--bg2);border-radius:22px;padding:30px;border:1px solid #ffffff12}
+.map{border-radius:22px;overflow:hidden;margin-top:28px;border:1px solid #ffffff18}.map iframe{width:100%;height:320px;border:0;display:block;filter:grayscale(.2)}
+footer{padding:40px 0;text-align:center;color:var(--m);font-size:.85rem;border-top:1px solid #ffffff12}
+footer img{height:56px;margin:0 auto 12px;width:auto}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 30px #25d36688;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #25d36699}70%{box-shadow:0 0 0 18px #25d36600}}
+.reveal{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none}
+@media(max-width:860px){.hero,.sim,.contact{grid-template-columns:1fr}nav .links{display:none}.hero-logo{max-width:420px;margin:auto}section{padding:72px 0}.sim{padding:24px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#" class="brand"><img src="logo.png" alt="Insano Açaí Brumadinho"></a>
+<div class="links"><a href="#cardapio">Delícias</a><a href="#monte">Monte o seu</a><a href="#como">Como pedir</a><a href="#contato">Contato</a></div>
+<a class="btn" href="https://wa.me/5531996297968" target="_blank" rel="noopener">Pedir agora</a></div></nav>
+<header><div class="wrap hero">
+<div class="reveal"><span class="tag">Brumadinho · Centro</span>
+<h1>Açaí e sobremesas <span class="hl">insanas</span>, do jeito que você quiser</h1>
+<p class="lead">Potes caprichados, chantilly, morango, chocolate e muito mais. Monte seu pedido aqui e ele chega pronto no WhatsApp do Insano.</p>
+<div class="cta"><a class="btn" href="#monte">Montar meu pedido</a><a class="btn ghost" href="https://wa.me/5531996297968" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="stats"><div><b>4,6 ★</b><span>no Google</span></div><div><b>100+</b><span>avaliações</span></div><div><b>@insanobrum</b><span>no Instagram</span></div></div></div>
+<div class="hero-side reveal"><div class="hero-logo"><img src="logo.png" alt="Logo Insano Açaí Brumadinho"></div><div class="hero-photo"><img src="fachada.jpg" alt="Insano Açaí Brumadinho"></div></div>
+</div></header>
+<div class="marquee"><div><span>Açaí no pote</span><span class="dot">✦</span><span>Chantilly</span><span class="dot">✦</span><span>Morango</span><span class="dot">✦</span><span>Gotas de chocolate</span><span class="dot">✦</span><span>Confetes</span><span class="dot">✦</span><span>Sorvete</span><span class="dot">✦</span><span>Peça pelo WhatsApp</span><span class="dot">✦</span><span>Açaí no pote</span><span class="dot">✦</span><span>Chantilly</span><span class="dot">✦</span><span>Morango</span><span class="dot">✦</span><span>Gotas de chocolate</span><span class="dot">✦</span><span>Confetes</span><span class="dot">✦</span><span>Sorvete</span><span class="dot">✦</span><span>Peça pelo WhatsApp</span><span class="dot">✦</span></div></div>
+<section id="sobre"><div class="wrap"><div class="title reveal"><small>Por que é insano</small><h2>Sobremesa que dá vontade só de olhar</h2><p>No coração de Brumadinho, o Insano monta potes e taças cheios de camadas, frutas e coberturas — pra comer ali com a família ou levar pra casa.</p></div><div class="cards"><div class="card reveal"><div class="ic">🍇</div><h3>Açaí cremoso</h3><p>Base bem batida e acompanhamentos generosos.</p></div><div class="card reveal"><div class="ic">🍓</div><h3>Potes montados</h3><p>Chantilly, morango e chocolate em camadas que impressionam.</p></div><div class="card reveal"><div class="ic">🍨</div><h3>Sorvetes e taças</h3><p>Opções pra quem prefere um geladinho diferente.</p></div><div class="card reveal"><div class="ic">👨‍👩‍👧</div><h3>Ambiente pra família</h3><p>Mesinhas na loja pra aproveitar com calma.</p></div></div></div></section>
+<section id="fotos" style="padding-top:0"><div class="wrap"><div class="gallery"><figure class="reveal"><img src="pote.jpg" alt="Pote Insano com morango" loading="lazy"><figcaption>Pote Insano com morango</figcaption></figure><figure class="reveal"><img src="morango.jpg" alt="Chantilly com morango e chocolate" loading="lazy"><figcaption>Chantilly com morango e chocolate</figcaption></figure><figure class="reveal"><img src="colher.jpg" alt="Colher recheada com confetes" loading="lazy"><figcaption>Colher recheada com confetes</figcaption></figure><figure class="reveal"><img src="fachada.jpg" alt="Nossa loja no Centro" loading="lazy"><figcaption>Nossa loja no Centro</figcaption></figure></div></div></section>
+<section id="cardapio" style="background:var(--bg2)"><div class="wrap"><div class="title reveal"><small>Delícias</small><h2>O que tem no Insano</h2><p>Tamanhos e valores: é só chamar no WhatsApp.</p></div><div class="menu"><div class="menu-col reveal"><h3>Açaí</h3><ul><li><span>Açaí no copo</span></li><li><span>Açaí no pote</span></li><li><span>Açaí com frutas</span></li></ul></div><div class="menu-col reveal"><h3>Sobremesas</h3><ul><li><span>Pote com chantilly e morango</span></li><li><span>Taça com confetes</span></li><li><span>Sobremesa com chocolate</span></li></ul></div><div class="menu-col reveal"><h3>Gelados</h3><ul><li><span>Sorvetes</span></li><li><span>Copos especiais</span></li><li><span>Novidades da semana</span></li></ul></div></div></div></section>
+<section id="monte"><div class="wrap"><div class="title reveal"><small>Monte o seu</small><h2>Monte seu açaí insano</h2><p>Escolha tudo aqui e mande o pedido direto pro WhatsApp da loja.</p></div>
+<div class="sim reveal"><div id="simg"><div class="sim-group" data-label="Tamanho"><h4>Tamanho</h4><div class="chips"><label class="chip"><input type="radio" name="g0" value="Pequeno" checked><span>Pequeno</span></label><label class="chip"><input type="radio" name="g0" value="Médio"><span>Médio</span></label><label class="chip"><input type="radio" name="g0" value="Grande"><span>Grande</span></label></div></div><div class="sim-group" data-label="Frutas"><h4>Frutas</h4><div class="chips"><label class="chip"><input type="checkbox" name="g1" value="Morango"><span>Morango</span></label><label class="chip"><input type="checkbox" name="g1" value="Banana"><span>Banana</span></label><label class="chip"><input type="checkbox" name="g1" value="Kiwi"><span>Kiwi</span></label></div></div><div class="sim-group" data-label="Coberturas"><h4>Coberturas</h4><div class="chips"><label class="chip"><input type="checkbox" name="g2" value="Chantilly"><span>Chantilly</span></label><label class="chip"><input type="checkbox" name="g2" value="Leite condensado"><span>Leite condensado</span></label><label class="chip"><input type="checkbox" name="g2" value="Calda de chocolate"><span>Calda de chocolate</span></label><label class="chip"><input type="checkbox" name="g2" value="Creme de avelã"><span>Creme de avelã</span></label></div></div><div class="sim-group" data-label="Crocantes"><h4>Crocantes</h4><div class="chips"><label class="chip"><input type="checkbox" name="g3" value="Gotas de chocolate"><span>Gotas de chocolate</span></label><label class="chip"><input type="checkbox" name="g3" value="Confete"><span>Confete</span></label><label class="chip"><input type="checkbox" name="g3" value="Amendoim"><span>Amendoim</span></label><label class="chip"><input type="checkbox" name="g3" value="Granola"><span>Granola</span></label><label class="chip"><input type="checkbox" name="g3" value="Leite em pó"><span>Leite em pó</span></label></div></div><div class="sim-group" data-label="Como prefere"><h4>Como prefere</h4><div class="chips"><label class="chip"><input type="radio" name="g4" value="Retirar na loja" checked><span>Retirar na loja</span></label><label class="chip"><input type="radio" name="g4" value="Entrega"><span>Entrega</span></label></div></div></div>
+<div class="resumo"><h4>Seu pedido</h4><div id="res"></div>
+<input id="nome" placeholder="Seu nome">
+<input id="x0" placeholder="Endereço (se for entrega)">
+<button class="btn" id="enviar" type="button">Enviar pedido no WhatsApp</button></div></div></div></section>
+<section id="como" style="background:var(--bg2)"><div class="wrap"><div class="title reveal"><small>Simples assim</small><h2>Pedir é rapidinho</h2></div><div class="steps"><div class="step reveal"><b>1</b><h3>Monte</h3><p>Escolha tamanho, frutas e coberturas.</p></div><div class="step reveal"><b>2</b><h3>Envie</h3><p>O pedido vai prontinho pro WhatsApp.</p></div><div class="step reveal"><b>3</b><h3>Confirme</h3><p>A loja confirma valor e tempo.</p></div><div class="step reveal"><b>4</b><h3>Aproveite</h3><p>Na loja ou em casa.</p></div></div></div></section>
+<section id="contato"><div class="wrap"><div class="title reveal"><small>Fale com a gente</small><h2>Contato e localização</h2></div>
+<div class="contact"><ul class="info reveal"><li><span class="k">Endereço</span><span>Av. Vigilato Rodrigues Braga, 261 - Centro, Brumadinho - MG</span></li><li><span class="k">WhatsApp</span><span>(31) 99629-7968</span></li><li><span class="k">Instagram</span><span>@insanobrum</span></li><li><span class="k">Horário</span><span>Consulte pelo WhatsApp</span></li></ul>
+<form class="form reveal" id="form"><input id="fn" placeholder="Seu nome" required><textarea id="fm" rows="4" placeholder="Dúvida, encomenda, sugestão…" required></textarea><button class="btn" type="submit">Enviar pelo WhatsApp</button></form></div>
+<div class="map reveal"><iframe loading="lazy" src="https://www.google.com/maps?q=Insano Açai Brumadinho, Av. Vigilato Rodrigues Braga 261, Brumadinho MG&output=embed" title="Mapa"></iframe></div></div></section>
+<footer><img src="logo.png" alt=""><p>Insano Açaí Brumadinho · Av. Vigilato Rodrigues Braga, 261 - Centro, Brumadinho/MG</p></footer>
+<a class="wa" href="https://wa.me/5531996297968" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="32" height="32" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23.1 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.2 9.8 10 5.1 16 5.1s10.7 4.7 10.7 10.5S22 26.2 16 26.2zm5.9-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5v-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg></a>
+<script>
+const WA="5531996297968";
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const groups=[...document.querySelectorAll('.sim-group')];
+function resumo(){return groups.map(g=>{const v=[...g.querySelectorAll('input:checked')].map(i=>i.value);return v.length?g.dataset.label+': '+v.join(', '):''}).filter(Boolean).join('\n')}
+function upd(){document.getElementById('res').textContent=resumo()||'Escolha as opções ao lado'}
+document.getElementById('simg').addEventListener('change',upd);upd();
+const EXTRA=["Endereço (se for entrega)"];
+document.getElementById('enviar').onclick=()=>{const n=document.getElementById('nome').value.trim();
+let t="Olá, Insano Açaí! Vim pelo site e quero fazer um pedido."+(n?' Meu nome é '+n+'.':'')+'\n\n'+resumo();
+EXTRA.forEach((p,i)=>{const v=document.getElementById('x'+i).value.trim();if(v)t+='\n'+p+': '+v});
+window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')};
+document.getElementById('form').onsubmit=e=>{e.preventDefault();const t='Olá! Meu nome é '+document.getElementById('fn').value+'.\n'+document.getElementById('fm').value;window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')};
+</script>
+</body>
+</html>
