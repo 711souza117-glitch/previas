@@ -75,7 +75,7 @@ h1,h2,h3,.head{{font-family:'{font_head}',Montserrat,sans-serif}}
 nav{{position:fixed;inset:0 0 auto;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff12}}
 nav .wrap{{display:flex;align-items:center;justify-content:space-between;height:68px}}
 nav .brand{{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.5px}}
-nav .brand img{{height:44px;width:auto}}
+nav .brand img{{height:46px;width:auto;background:#fff;border-radius:12px;padding:4px 8px}}
 nav .links{{display:flex;gap:26px;font-weight:600;font-size:.92rem}}nav .links a:hover{{color:var(--a)}}
 .btn{{display:inline-flex;align-items:center;gap:8px;background:var(--a);color:{c.get('btn_text','#111')};font-weight:800;padding:14px 26px;border-radius:999px;box-shadow:0 0 28px color-mix(in srgb,var(--a) 55%,transparent);transition:.25s;border:0;cursor:pointer;font-family:inherit;font-size:1rem}}
 .btn:hover{{transform:translateY(-2px);box-shadow:0 0 44px var(--a)}}
