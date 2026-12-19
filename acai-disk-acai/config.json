@@ -1,0 +1,67 @@
+{
+ "name": "Disk Açaí Brumadinho",
+ "title": "Disk Açaí Brumadinho · Açaí, sorvetes e delícias no copo",
+ "description": "Disk Açaí Brumadinho: monte seu açaí do seu jeito e peça direto pelo WhatsApp. Av. Vigilato Rodrigues Braga, 278 - Centro.",
+ "logo": "logo.png",
+ "logo_bg": "#ffffff",
+ "accent": "#f2e600",
+ "accent2": "#a21caf",
+ "bg": "#14061c",
+ "bg2": "#22102e",
+ "btn_text": "#2a0a35",
+ "font_head": "Montserrat",
+ "whatsapp": "5531971731923",
+ "nav": [["Delícias","cardapio"],["Monte o seu","monte"],["Como pedir","como"],["Contato","contato"]],
+ "nav_cta": "Pedir agora",
+ "tag": "O açaí de Brumadinho",
+ "h1": "Seu açaí <span class=\"hl\">do seu jeito</span>, montado e pedido em 1 minuto",
+ "lead": "Escolha o tamanho, os acompanhamentos e as coberturas aqui no site — o pedido chega prontinho no WhatsApp do Disk Açaí.",
+ "cta1": "Montar meu açaí",
+ "stats": [["4,6 ★","no Google"],["170+","avaliações"],["Centro","de Brumadinho"]],
+ "hero_img": "fachada.jpg",
+ "marquee": ["Açaí cremoso","Sorvetes","Copos recheados","Morango","Leite Ninho","Creme de avelã","Peça pelo WhatsApp"],
+ "about_kicker": "Por que todo mundo volta",
+ "about_title": "Ponto de encontro da galera no Centro",
+ "about_text": "Açaí bem servido, sorvete e copos recheados num espaço alegre na Av. Vigilato Rodrigues Braga. É só chegar — ou pedir pelo WhatsApp.",
+ "highlights": [
+  {"icon":"🍇","title":"Açaí cremoso","text":"Batido na hora, do jeito que você gosta, com acompanhamentos à vontade."},
+  {"icon":"🍓","title":"Copos recheados","text":"Camadas de creme, morango e crocância — sobremesa que vira foto."},
+  {"icon":"🍦","title":"Sorvetes","text":"Pra quem prefere um sorvete geladinho no fim de tarde."},
+  {"icon":"📲","title":"Pedido sem complicação","text":"Monte no site e mande direto pro WhatsApp da loja."}
+ ],
+ "gallery": [
+  {"src":"copo.jpg","alt":"Açaí com frutas"},
+  {"src":"pave.jpg","alt":"Copos recheados de morango"},
+  {"src":"fachada.jpg","alt":"Nossa loja no Centro"}
+ ],
+ "items_id": "cardapio",
+ "items_kicker": "Delícias",
+ "items_title": "O que tem no Disk Açaí",
+ "items_note": "Cardápio completo, tamanhos e valores: é só chamar no WhatsApp.",
+ "items": [
+  {"title":"Açaí","list":[["Açaí no copo"],["Açaí com frutas"],["Açaí com creme de avelã"],["Açaí com leite Ninho"]]},
+  {"title":"Copos & sobremesas","list":[["Copo recheado de morango"],["Copo de chocolate"],["Sobremesas da semana"]]},
+  {"title":"Gelados","list":[["Sorvetes"],["Picolés"],["Novidades toda semana"]]}
+ ],
+ "simulator": {
+  "kicker":"Monte o seu",
+  "title":"Monte seu açaí agora",
+  "text":"Escolha tudo aqui e mande o pedido direto pro WhatsApp da loja.",
+  "groups":[
+   {"label":"Tamanho","single":true,"options":["Pequeno","Médio","Grande"]},
+   {"label":"Frutas","options":["Morango","Banana","Kiwi","Manga"]},
+   {"label":"Acompanhamentos","options":["Leite Ninho","Granola","Paçoca","Leite condensado","Creme de avelã","Bis","Confete"]},
+   {"label":"Como prefere","single":true,"options":["Retirar na loja","Entrega"]}
+  ],
+  "summary_title":"Seu pedido",
+  "extra_fields":["Endereço (se for entrega)"],
+  "button":"Enviar pedido no WhatsApp",
+  "msg_intro":"Olá, Disk Açaí! Vim pelo site e quero fazer um pedido."
+ },
+ "steps": [["Monte","Escolha tamanho, frutas e acompanhamentos."],["Envie","O pedido vai prontinho pro WhatsApp."],["Confirme","A loja confirma valor e tempo de preparo."],["Aproveite","Retire na loja ou receba em casa."]],
+ "steps_title": "Pedir é rapidinho",
+ "info": [["Endereço","Av. Vigilato Rodrigues Braga, 278 - Loja 3 - Centro, Brumadinho - MG"],["WhatsApp","(31) 97173-1923"],["Facebook","/diskacaibrumadinho"],["Horário","Consulte pelo WhatsApp"]],
+ "form_placeholder": "Dúvida, encomenda para festa, sugestão…",
+ "map_q": "Disk Açaí Brumadinho, Av. Vigilato Rodrigues Braga 278, Brumadinho MG",
+ "footer_addr": "Av. Vigilato Rodrigues Braga, 278 - Centro, Brumadinho/MG"
+}
