@@ -1,0 +1,250 @@
+{
+ "lang": "en",
+ "t_name": "Your name",
+ "t_steps_kicker": "Simple as that",
+ "t_contact_kicker": "Get in touch",
+ "t_form_btn": "Send on WhatsApp",
+ "t_myname": " My name is ",
+ "t_hello": "Hi! My name is ",
+ "contact_title": "Contact & location",
+ "logo_bg": "transparent",
+ "name": "Julia Lordeiro Salon",
+ "title": "Julia Lordeiro Salon · Color, blondes & extensions in Marlborough, MA",
+ "description": "Julia Lordeiro Salon in Marlborough, MA: haircuts, color correction, blondes, balayage and hair extensions by a L'Oréal Professional trained stylist. Book on WhatsApp.",
+ "logo": "logo.png",
+ "accent": "#eab0a6",
+ "accent2": "#b8232b",
+ "bg": "#140b0c",
+ "bg2": "#221315",
+ "btn_text": "#2a1012",
+ "whatsapp": "19783331171",
+ "nav": [
+  [
+   "Services",
+   "servicos"
+  ],
+  [
+   "Book",
+   "monte"
+  ],
+  [
+   "How it works",
+   "como"
+  ],
+  [
+   "Contact",
+   "contato"
+  ]
+ ],
+ "nav_cta": "Book now",
+ "items_id": "servicos",
+ "tag": "Marlborough, MA · 5.0 ★ on Google",
+ "h1": "Hair that brings back your <span class=\"hl\">self-love</span>",
+ "lead": "Cuts, color correction, blondes, balayage and hair extensions by Julia Lordeiro, a L'Oréal Professional trained stylist caring for women since 1994. Falamos português!",
+ "cta1": "Book my appointment",
+ "stats": [
+  [
+   "5.0 ★",
+   "57 reviews"
+  ],
+  [
+   "Since 1994",
+   "doing hair"
+  ],
+  [
+   "🇧🇷",
+   "Falamos português"
+  ]
+ ],
+ "marquee": [
+  "Blondes",
+  "Balayage",
+  "Color correction",
+  "Mega hair",
+  "Haircuts",
+  "Morena iluminada",
+  "Book on WhatsApp"
+ ],
+ "about_kicker": "Meet Julia",
+ "about_title": "30 years of experience, now in Marlborough",
+ "about_text": "Trained by L'Oréal Professional, Julia owned her own salon in Brazil since 2013 and now transforms women's hair in the US, with constant training in the newest trends and techniques.",
+ "highlights": [
+  {
+   "icon": "✨",
+   "title": "Blondes & balayage",
+   "text": "Bright, healthy blondes and sun-kissed brunettes."
+  },
+  {
+   "icon": "🎨",
+   "title": "Color correction",
+   "text": "Fixing color with care for the health of your hair."
+  },
+  {
+   "icon": "💁‍♀️",
+   "title": "Mega hair",
+   "text": "Natural-looking extensions with full volume."
+  },
+  {
+   "icon": "💋",
+   "title": "Personal care",
+   "text": "Clients love her kindness, punctuality and attention."
+  }
+ ],
+ "hero_img": "layers.jpg",
+ "gallery": [
+  {
+   "src": "blonde.jpg",
+   "alt": "Blonde makeover"
+  },
+  {
+   "src": "layers.jpg",
+   "alt": "Layers & balayage"
+  },
+  {
+   "src": "extensions.jpg",
+   "alt": "Hair extensions"
+  }
+ ],
+ "items_kicker": "Services",
+ "items_title": "What Julia does best",
+ "items_note": "Prices depend on your hair: send a photo on WhatsApp and get a quote.",
+ "items": [
+  {
+   "title": "Color",
+   "list": [
+    [
+     "Blondes & highlights"
+    ],
+    [
+     "Balayage"
+    ],
+    [
+     "Morena iluminada"
+    ],
+    [
+     "Color correction"
+    ]
+   ]
+  },
+  {
+   "title": "Cuts & styling",
+   "list": [
+    [
+     "Women's haircut"
+    ],
+    [
+     "Layers & long bob"
+    ],
+    [
+     "Blowout"
+    ],
+    [
+     "Treatments"
+    ]
+   ]
+  },
+  {
+   "title": "Extensions",
+   "list": [
+    [
+     "Mega hair"
+    ],
+    [
+     "Extension maintenance"
+    ],
+    [
+     "Volume & length"
+    ],
+    [
+     "Consultation"
+    ]
+   ]
+  }
+ ],
+ "simulator": {
+  "kicker": "Book",
+  "title": "Book your appointment",
+  "text": "Choose your service and availability. Then send a photo of your hair and one of inspiration on WhatsApp.",
+  "groups": [
+   {
+    "label": "Service",
+    "options": [
+     "Haircut",
+     "Blondes / highlights",
+     "Balayage",
+     "Color correction",
+     "Mega hair",
+     "Treatment"
+    ]
+   },
+   {
+    "label": "Preferred day",
+    "single": true,
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ]
+   },
+   {
+    "label": "Time",
+    "single": true,
+    "options": [
+     "Morning",
+     "Afternoon",
+     "Evening"
+    ]
+   }
+  ],
+  "summary_title": "Your appointment",
+  "empty": "Choose your options",
+  "extra_fields": [
+   "Phone"
+  ],
+  "button": "Book on WhatsApp",
+  "msg_intro": "Hi Julia! I found you on your website and I'd like to book an appointment."
+ },
+ "steps": [
+  [
+   "Choose",
+   "Pick your service and time."
+  ],
+  [
+   "Send",
+   "Your request goes to Julia's WhatsApp."
+  ],
+  [
+   "Share photos",
+   "Send your hair + inspiration photo."
+  ],
+  [
+   "Glow",
+   "Julia confirms and you get your new look."
+  ]
+ ],
+ "steps_title": "Booking takes one minute",
+ "info": [
+  [
+   "Address",
+   "221 Boston Post Rd E #365H, Marlborough, MA 01752"
+  ],
+  [
+   "WhatsApp",
+   "+1 (978) 333-1171"
+  ],
+  [
+   "Hours",
+   "Mon–Sat · Sunday closed"
+  ],
+  [
+   "Languages",
+   "English · Português"
+  ]
+ ],
+ "form_placeholder": "Question, quote, special request…",
+ "map_q": "Julia Lordeiro Salon, 221 Boston Post Rd E, Marlborough, MA",
+ "footer_addr": "221 Boston Post Rd E #365H · Marlborough, MA"
+}
