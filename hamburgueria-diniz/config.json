@@ -1,0 +1,57 @@
+{
+ "name": "Diniz Burguer",
+ "title": "Diniz Burguer · Hambúrgueres e lanches em Mário Campos",
+ "description": "Diniz Burguer: hambúrgueres e lanches caprichados no Centro de Mário Campos. Monte seu pedido e mande pelo WhatsApp.",
+ "logo": "logo.png",
+ "logo_bg": "transparent",
+ "accent": "#f2b632",
+ "accent2": "#2f8a4a",
+ "bg": "#0d1a12",
+ "bg2": "#15281c",
+ "btn_text": "#1d1206",
+ "whatsapp": "5531995420320",
+ "nav": [["Cardápio","cardapio"],["Monte o seu","monte"],["Como pedir","como"],["Contato","contato"]],
+ "nav_cta": "Pedir agora",
+ "tag": "Mário Campos · Centro",
+ "h1": "O lanche <span class=\"hl\">caprichado</span> de Mário Campos, agora com pedido online",
+ "lead": "Hambúrgueres e lanches bem servidos, do jeito que a cidade já conhece. Monte seu pedido aqui e ele chega pronto no WhatsApp do Diniz.",
+ "cta1": "Montar meu pedido",
+ "stats": [["4,8 ★","no Google"],["iFood","e delivery"],["18h","todo fim de tarde"]],
+ "hero_img": "fachada.jpg",
+ "marquee": ["Hambúrguer","Cheddar","Catupiry","Batata palha","Delivery na região","Peça pelo WhatsApp"],
+ "about_kicker": "Por que pedir no Diniz",
+ "about_title": "Lanche que virou o preferido da cidade",
+ "about_text": "Na Rua Manoel José Campos, o Diniz Burguer prepara lanches recheados e bem montados, para comer na loja ou receber em casa.",
+ "highlights": [
+  {"icon":"🍔","title":"Hambúrgueres","text":"Pão macio, carne suculenta e recheio generoso."},
+  {"icon":"🧀","title":"Cheddar e Catupiry","text":"Acrescente o queijo que você ama no seu lanche."},
+  {"icon":"🛵","title":"Entrega na região","text":"Peça de casa e receba quentinho."},
+  {"icon":"⚡","title":"Rápido","text":"Os clientes elogiam: o lanche chega rapidinho."}
+ ],
+ "gallery": [{"src":"fachada.jpg","alt":"Nossa loja no Centro de Mário Campos"}],
+ "items_kicker": "Cardápio",
+ "items_title": "O que tem no Diniz",
+ "items_note": "Cardápio completo e valores: é só chamar no WhatsApp.",
+ "items": [
+  {"title":"Hambúrgueres","list":[["X-Burguer"],["X-Salada"],["X-Bacon"],["X-Tudo"]]},
+  {"title":"Lanches","list":[["Lanches da casa"],["Macarrão na chapa"],["Porções"]]},
+  {"title":"Adicionais","list":[["Cheddar"],["Catupiry"],["Batata palha"],["Bebidas geladas"]]}
+ ],
+ "simulator": {
+  "kicker":"Monte o seu","title":"Monte seu pedido","text":"Escolha tudo aqui e mande direto pro WhatsApp do Diniz.",
+  "groups":[
+   {"label":"Lanche","options":["X-Burguer","X-Salada","X-Bacon","X-Tudo","Macarrão na chapa"]},
+   {"label":"Adicionais","options":["Cheddar","Catupiry","Bacon extra","Ovo"]},
+   {"label":"Bebida","options":["Refrigerante lata","Refrigerante 2L","Suco"]},
+   {"label":"Como prefere","single":true,"options":["Entrega","Retirar na loja"]}
+  ],
+  "summary_title":"Seu pedido","extra_fields":["Endereço (se for entrega)"],
+  "button":"Enviar pedido no WhatsApp","msg_intro":"Olá, Diniz Burguer! Vim pelo site e quero fazer um pedido."
+ },
+ "steps": [["Monte","Escolha o lanche e os adicionais."],["Envie","O pedido vai pronto pro WhatsApp."],["Confirme","A loja confirma valor e taxa de entrega."],["Receba","Em casa ou na loja."]],
+ "steps_title": "Pedir é rapidinho",
+ "info": [["Endereço","Rua Manoel José Campos, 224 - Loja - Centro, Mário Campos - MG"],["WhatsApp","(31) 99542-0320"],["Horário","Ter a Qui 18h–23h · Sex a Dom 18h–0h · Seg fechado"],["Pagamento","Consulte pelo WhatsApp"]],
+ "form_placeholder": "Dúvida, encomenda, sugestão…",
+ "map_q": "Diniz Burguer, Rua Manoel José Campos 224, Mário Campos MG",
+ "footer_addr": "Rua Manoel José Campos, 224 - Centro, Mário Campos/MG"
+}
