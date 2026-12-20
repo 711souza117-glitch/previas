@@ -67,7 +67,7 @@
  ],
  "about_kicker": "Why Della's",
  "about_title": "A cozy salon that clients come back to every month",
- "about_text": "Della's Salon & Beauty is a warm, spotless space on Franklin Commons where every client gets honest advice and results that last.",
+ "about_text": "Della's Salon & Beauty is a warm, spotless space in Framingham where every client gets honest advice and results that last.",
  "highlights": [
   {
    "icon": "✂️",
@@ -90,8 +90,21 @@
    "text": "Clients highlight the quality and the affordable prices."
   }
  ],
- "hero_img": "fachada.jpg",
- "gallery": [],
+ "hero_img": "extensions.jpg",
+ "gallery": [
+  {
+   "src": "extensions.jpg",
+   "alt": "Hair extensions"
+  },
+  {
+   "src": "curls.jpg",
+   "alt": "Braids & curls"
+  },
+  {
+   "src": "highlights.jpg",
+   "alt": "Highlights"
+  }
+ ],
  "items_kicker": "Services",
  "items_title": "What we do at Della's",
  "items_note": "Prices and availability: just send us a message on WhatsApp.",
@@ -214,7 +227,7 @@
  "info": [
   [
    "Address",
-   "3 Franklin Commons, Framingham, MA 01702"
+   "220 Howard St, Framingham, MA 01702"
   ],
   [
    "WhatsApp",
@@ -230,6 +243,6 @@
   ]
  ],
  "form_placeholder": "Question, price, special request…",
- "map_q": "3 Franklin Commons, Framingham, MA 01702",
- "footer_addr": "3 Franklin Commons · Framingham, MA"
+ "map_q": "220 Howard St, Framingham, MA 01702",
+ "footer_addr": "220 Howard St · Framingham, MA"
 }
