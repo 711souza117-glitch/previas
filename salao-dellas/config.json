@@ -1,0 +1,235 @@
+{
+ "lang": "en",
+ "t_name": "Your name",
+ "t_steps_kicker": "Simple as that",
+ "t_contact_kicker": "Get in touch",
+ "t_form_btn": "Send on WhatsApp",
+ "t_myname": " My name is ",
+ "t_hello": "Hi! My name is ",
+ "contact_title": "Contact & location",
+ "logo_bg": "transparent",
+ "name": "Della's Salon & Beauty",
+ "title": "Della's Salon & Beauty · Hair Spa in Framingham, MA",
+ "description": "Della's Salon & Beauty in Framingham, MA: haircuts, keratin straightening, extensions, color and spa. Book your appointment on WhatsApp.",
+ "logo": "logo.png",
+ "accent": "#d9805f",
+ "accent2": "#b5462c",
+ "bg": "#170d0a",
+ "bg2": "#24140f",
+ "btn_text": "#1a0d09",
+ "whatsapp": "15082390508",
+ "nav": [
+  [
+   "Services",
+   "servicos"
+  ],
+  [
+   "Book",
+   "monte"
+  ],
+  [
+   "How it works",
+   "como"
+  ],
+  [
+   "Contact",
+   "contato"
+  ]
+ ],
+ "nav_cta": "Book now",
+ "items_id": "servicos",
+ "tag": "Framingham, MA · Tue–Sat 9am–5pm",
+ "h1": "Your <span class=\"hl\">glow-up</span> starts here",
+ "lead": "Haircuts, keratin, extensions and spa care with a Brazilian touch. Pick your service and book in one minute on WhatsApp. Falamos português!",
+ "cta1": "Book my appointment",
+ "stats": [
+  [
+   "5.0 ★",
+   "on Google"
+  ],
+  [
+   "Tue–Sat",
+   "9am to 5pm"
+  ],
+  [
+   "🇧🇷",
+   "Falamos português"
+  ]
+ ],
+ "marquee": [
+  "Haircuts",
+  "Keratin straightening",
+  "Extensions",
+  "Color & highlights",
+  "Hair spa",
+  "Spa dos pés",
+  "Book on WhatsApp"
+ ],
+ "about_kicker": "Why Della's",
+ "about_title": "A cozy salon that clients come back to every month",
+ "about_text": "Della's Salon & Beauty is a warm, spotless space on Franklin Commons where every client gets honest advice and results that last.",
+ "highlights": [
+  {
+   "icon": "✂️",
+   "title": "Precise cuts",
+   "text": "Stylists who listen and pay attention to every detail."
+  },
+  {
+   "icon": "✨",
+   "title": "Keratin & smoothing",
+   "text": "Silky, frizz-free hair that stays smooth for weeks."
+  },
+  {
+   "icon": "💇‍♀️",
+   "title": "Extensions & color",
+   "text": "Length, volume and highlights done right."
+  },
+  {
+   "icon": "🦋",
+   "title": "Fair prices",
+   "text": "Clients highlight the quality and the affordable prices."
+  }
+ ],
+ "hero_img": "fachada.jpg",
+ "gallery": [],
+ "items_kicker": "Services",
+ "items_title": "What we do at Della's",
+ "items_note": "Prices and availability: just send us a message on WhatsApp.",
+ "items": [
+  {
+   "title": "Hair",
+   "list": [
+    [
+     "Women's haircut"
+    ],
+    [
+     "Kids' haircut"
+    ],
+    [
+     "Blowout & styling"
+    ],
+    [
+     "Hair spa / treatment"
+    ]
+   ]
+  },
+  {
+   "title": "Smoothing & color",
+   "list": [
+    [
+     "Keratin straightening"
+    ],
+    [
+     "Brazilian blowout"
+    ],
+    [
+     "Color & highlights"
+    ],
+    [
+     "Toner & gloss"
+    ]
+   ]
+  },
+  {
+   "title": "Beauty",
+   "list": [
+    [
+     "Hair extensions"
+    ],
+    [
+     "Spa dos pés (pedicure)"
+    ],
+    [
+     "Manicure"
+    ],
+    [
+     "Special occasion hair"
+    ]
+   ]
+  }
+ ],
+ "simulator": {
+  "kicker": "Book",
+  "title": "Book your appointment",
+  "text": "Choose the service and the best time for you. We confirm on WhatsApp.",
+  "groups": [
+   {
+    "label": "Service",
+    "options": [
+     "Haircut",
+     "Keratin straightening",
+     "Color / highlights",
+     "Extensions",
+     "Hair spa",
+     "Pedicure / manicure"
+    ]
+   },
+   {
+    "label": "Preferred day",
+    "single": true,
+    "options": [
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ]
+   },
+   {
+    "label": "Time",
+    "single": true,
+    "options": [
+     "Morning",
+     "Afternoon"
+    ]
+   }
+  ],
+  "summary_title": "Your appointment",
+  "empty": "Choose your options",
+  "extra_fields": [
+   "Phone"
+  ],
+  "button": "Book on WhatsApp",
+  "msg_intro": "Hi Della's! I found you on your website and I'd like to book an appointment."
+ },
+ "steps": [
+  [
+   "Choose",
+   "Pick your service and time."
+  ],
+  [
+   "Send",
+   "Your request goes to our WhatsApp."
+  ],
+  [
+   "Confirm",
+   "We confirm the date and the price."
+  ],
+  [
+   "Glow",
+   "Come in and enjoy your new look."
+  ]
+ ],
+ "steps_title": "Booking takes one minute",
+ "info": [
+  [
+   "Address",
+   "3 Franklin Commons, Framingham, MA 01702"
+  ],
+  [
+   "WhatsApp",
+   "+1 (508) 239-0508"
+  ],
+  [
+   "Hours",
+   "Tuesday to Saturday, 9am to 5pm"
+  ],
+  [
+   "Languages",
+   "English · Português"
+  ]
+ ],
+ "form_placeholder": "Question, price, special request…",
+ "map_q": "3 Franklin Commons, Framingham, MA 01702",
+ "footer_addr": "3 Franklin Commons · Framingham, MA"
+}

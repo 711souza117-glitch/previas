@@ -1,0 +1,252 @@
+{
+ "lang": "en",
+ "t_name": "Your name",
+ "t_steps_kicker": "Simple as that",
+ "t_contact_kicker": "Get in touch",
+ "t_form_btn": "Send on WhatsApp",
+ "t_myname": " My name is ",
+ "t_hello": "Hi! My name is ",
+ "contact_title": "Contact & location",
+ "logo_bg": "transparent",
+ "name": "Delana's Bakery",
+ "title": "Delana's Bakery · Brazilian bakery in Marlborough, MA",
+ "description": "Delana's Bakery in Marlborough, MA: fresh pão de queijo, coxinhas, pastéis, sandwiches and Brazilian sweets. Order on WhatsApp.",
+ "logo": "logo.png",
+ "accent": "#f6b63a",
+ "accent2": "#d4262e",
+ "bg": "#0b1030",
+ "bg2": "#141b46",
+ "btn_text": "#141b46",
+ "whatsapp": "15086244770",
+ "nav": [
+  [
+   "Menu",
+   "cardapio"
+  ],
+  [
+   "Order",
+   "monte"
+  ],
+  [
+   "How it works",
+   "como"
+  ],
+  [
+   "Contact",
+   "contato"
+  ]
+ ],
+ "nav_cta": "Order now",
+ "tag": "Marlborough, MA · Open every day",
+ "h1": "Fresh <span class=\"hl\">Brazilian bakery</span>, ready in one message",
+ "lead": "Pão de queijo, coxinhas, pastéis, sandwiches and sweets made fresh every day on Main Street. Build your order here and send it straight to our WhatsApp.",
+ "cta1": "Build my order",
+ "stats": [
+  [
+   "4.3 ★",
+   "248 reviews"
+  ],
+  [
+   "5:30am",
+   "open early"
+  ],
+  [
+   "🇧🇷",
+   "Falamos português"
+  ]
+ ],
+ "marquee": [
+  "Pão de queijo",
+  "Coxinha",
+  "Pastel",
+  "Kibe",
+  "French roll",
+  "Queijadinha",
+  "Cocada",
+  "Coffee"
+ ],
+ "about_kicker": "Why Delana's",
+ "about_title": "The taste of a real padaria brasileira",
+ "about_text": "Delana's Bakery bakes fresh breads, savory snacks and desserts every morning, with coffee, juices and big breakfast sandwiches.",
+ "highlights": [
+  {
+   "icon": "🧀",
+   "title": "Pão de queijo",
+   "text": "Warm cheese bread straight from the oven."
+  },
+  {
+   "icon": "🥟",
+   "title": "Salgados",
+   "text": "Coxinhas, kibe and pastéis fried to order."
+  },
+  {
+   "icon": "☕",
+   "title": "Breakfast",
+   "text": "Coffee, fresh orange juice and sandwiches from 5:30am."
+  },
+  {
+   "icon": "🍮",
+   "title": "Sweets",
+   "text": "Queijadinha, cocada, cakes and Brazilian desserts."
+  }
+ ],
+ "hero_img": "fachada.jpg",
+ "gallery": [
+  {
+   "src": "paodequeijo.jpg",
+   "alt": "Pão de queijo"
+  },
+  {
+   "src": "coxinha.jpg",
+   "alt": "Coxinhas"
+  },
+  {
+   "src": "queijadinha.jpg",
+   "alt": "Queijadinha"
+  }
+ ],
+ "items_kicker": "Menu",
+ "items_title": "Fresh every day at Delana's",
+ "items_note": "Full menu and prices: just send us a message on WhatsApp.",
+ "items": [
+  {
+   "title": "Salgados",
+   "list": [
+    [
+     "Coxinha"
+    ],
+    [
+     "Kibe"
+    ],
+    [
+     "Pastel"
+    ],
+    [
+     "Pão de queijo"
+    ]
+   ]
+  },
+  {
+   "title": "Breads & sandwiches",
+   "list": [
+    [
+     "French roll (pão francês)"
+    ],
+    [
+     "Breakfast sandwich"
+    ],
+    [
+     "Misto quente"
+    ],
+    [
+     "Daily lunch plate"
+    ]
+   ]
+  },
+  {
+   "title": "Sweets & drinks",
+   "list": [
+    [
+     "Queijadinha"
+    ],
+    [
+     "Cocada"
+    ],
+    [
+     "Cakes"
+    ],
+    [
+     "Coffee & fresh juice"
+    ]
+   ]
+  }
+ ],
+ "simulator": {
+  "kicker": "Order",
+  "title": "Build your order",
+  "text": "Choose everything here and send it straight to Delana's WhatsApp.",
+  "groups": [
+   {
+    "label": "Salgados",
+    "options": [
+     "Coxinha",
+     "Kibe",
+     "Pastel",
+     "Pão de queijo"
+    ]
+   },
+   {
+    "label": "Sweets",
+    "options": [
+     "Queijadinha",
+     "Cocada",
+     "Slice of cake"
+    ]
+   },
+   {
+    "label": "Drinks",
+    "options": [
+     "Coffee",
+     "Orange juice",
+     "Soda"
+    ]
+   },
+   {
+    "label": "Pickup or delivery",
+    "single": true,
+    "options": [
+     "Pickup at the store",
+     "Delivery"
+    ]
+   }
+  ],
+  "summary_title": "Your order",
+  "empty": "Choose your options",
+  "extra_fields": [
+   "Quantity / notes",
+   "Address (for delivery)"
+  ],
+  "button": "Send order on WhatsApp",
+  "msg_intro": "Hi Delana's! I found you on your website and I'd like to place an order."
+ },
+ "steps": [
+  [
+   "Build",
+   "Pick your favorites."
+  ],
+  [
+   "Send",
+   "Your order goes ready to our WhatsApp."
+  ],
+  [
+   "Confirm",
+   "We confirm the total and the time."
+  ],
+  [
+   "Enjoy",
+   "Pick it up or get it delivered."
+  ]
+ ],
+ "steps_title": "Ordering is quick",
+ "info": [
+  [
+   "Address",
+   "44 Main St, Marlborough, MA 01752"
+  ],
+  [
+   "WhatsApp",
+   "+1 (508) 624-4770"
+  ],
+  [
+   "Hours",
+   "Mon–Fri 5:30am–10pm · Sat 5:30am–9pm · Sun 6am–6pm"
+  ],
+  [
+   "Languages",
+   "English · Português"
+  ]
+ ],
+ "form_placeholder": "Question, party order, special request…",
+ "map_q": "Delana's Bakery, 44 Main St, Marlborough, MA 01752",
+ "footer_addr": "44 Main St · Marlborough, MA"
+}
